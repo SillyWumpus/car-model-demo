@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>車種識別</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>車種識別</h1>
+  <p id="status" role="status">Ollamaを確認しています</p>
+</header>
+<main>
+  <section class="photo" aria-label="画像">
+    <label id="drop" class="drop">
+      <input id="file" type="file" accept="image/*">
+      <img id="preview" alt="識別する車の画像" hidden>
+      <span id="hint"><strong>車の写真をここにドロップ</strong><span>クリックして選ぶか、貼り付けもできます</span></span>
+      <span id="next" class="next" hidden><strong>次の写真をここにドロップ</strong><span>クリックして選ぶか、貼り付けもできます</span></span>
+      <span id="overlay" class="overlay" aria-hidden="true">ドロップして識別</span>
+    </label>
+    <div class="samples">
+      <span>サンプル</span>
+      <button type="button" data-src="samples/car_004.jpg" aria-label="サンプル1"><img src="samples/car_004.jpg" alt=""></button>
+      <button type="button" data-src="samples/car_037.jpg" aria-label="サンプル2"><img src="samples/car_037.jpg" alt=""></button>
+      <button type="button" data-src="samples/car_024.jpg" aria-label="サンプル3"><img src="samples/car_024.jpg" alt=""></button>
+      <button type="button" data-src="samples/car_028.jpg" aria-label="サンプル4"><img src="samples/car_028.jpg" alt=""></button>
+    </div>
+  </section>
+  <section class="result" aria-label="結果">
+    <p id="message" aria-live="polite">写真を選ぶと、車種の候補を3つ表示します。</p>
+    <button id="cancel" type="button" hidden>中止</button>
+    <ol id="list" aria-live="polite"></ol>
+    <p id="note" hidden>候補と説明はAIの推定で、間違うことがあります。</p>
+  </section>
+</main>
+<footer>画像はこのMacの中だけで処理し、外部には送りません。</footer>
+<script src="app.js"></script>
+</body>
+</html>

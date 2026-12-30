@@ -1,0 +1,51 @@
+﻿file,maker,model,view,name_badge_visible,maker_ok,top1,top2,top3,answer1,answer2,answer3,reason1,seconds
+car_001.jpg,Toyota,Prius,front,no,yes,correct,wrong,wrong,トヨタ プリウス,トヨタ カローラスポーツ,トヨタ カローラ,黄色のボディ、流線型のサイドミラー、細いヘッドライトがプリウスの特徴,40.4
+car_002.jpg,Toyota,Prius,front,no,yes,correct,partial,wrong,トヨタ プリウス,トヨタ プリウスα,トヨタ カローラ,特徴的なハイトワゴン形状とトヨタのロゴ、ハイブリッドバッジが確認できる。,42.9
+car_003.jpg,Toyota,Aqua,front,no,yes,correct,wrong,wrong,トヨタ アクア,トヨタ プリウス,日産 ノート,トヨタのエンブレムと、特徴的なフロントマスク、ハイブリッドバッジが確認できる。,26.5
+car_004.jpg,Toyota,Aqua,front,no,yes,wrong,correct,wrong,トヨタ ヤリス,トヨタ アクア,トヨタ C-HR,トヨタのエンブレムと、コンパクトハッチバックのボディ形状が特徴。,42.9
+car_005.jpg,Toyota,Yaris Cross,front,no,yes,correct,wrong,wrong,トヨタ ヤリスクロス,トヨタ C-HR,トヨタ ライズ,トヨタのエンブレムと、ヤリスクロス特有のフロントマスクとサイドのエンブレムが確認できる。,26.4
+car_006.jpg,Toyota,Corolla Touring,front,no,yes,correct,wrong,wrong,トヨタ カローラツーリング,トヨタ カローラフィールダー,トヨタ カローラスポーツ,トヨタのエンブレムと、ワゴン型のボディ、フロントマスクがカローラツーリングに一致,25.4
+car_007.jpg,Toyota,Alphard,front,no,yes,correct,wrong,wrong,トヨタ アルファード,トヨタ ヴェルファイア,トヨタ ノア,大型の縦格子グリルと流線型のボディが特徴,39.9
+car_008.jpg,Toyota,Alphard,front,no,yes,wrong,wrong,wrong,トヨタ ノア,トヨタ ヴォクシー,トヨタ エスクァイア,大型ミニバン、トヨタエンブレム、特徴的なフロントグリルとサイドライン,25.1
+car_009.jpg,Toyota,Sienta,front,yes,yes,wrong,wrong,wrong,トヨタ bB,トヨタ タンク,トヨタ パッソ,トヨタのエンブレムと、特徴的なボックス型ボディとフロントマスクがbBに一致する。,43.4
+car_010.jpg,Toyota,RAV4,front,no,yes,correct,wrong,wrong,トヨタ RAV4,トヨタ ハリアー,トヨタ C-HR,トヨタのSUVで、角張ったボディと独特のヘッドライトが特徴。,24.6
+car_011.jpg,Toyota,Harrier,front,no,yes,correct,wrong,wrong,トヨタ ハリアー,トヨタ RAV4,レクサス RX,大型SUVのシルエット、フロントグリルとヘッドライトの形状がハリアーに一致,25.3
+car_012.jpg,Toyota,Crown Crossover,front,no,yes,wrong,wrong,wrong,トヨタ bZ4X,トヨタ C-HR,トヨタ ハリアー,クロスオーバーSUVのシルエット、細いヘッドライト、大径ホイールが特徴,19.9
+car_013.jpg,Toyota,Land Cruiser Prado,rear,no,yes,correct,partial,wrong,トヨタ ランドクルーザープラド,トヨタ ランドクルーザー,トヨタ ハイラックス,リアにスペアタイヤを備えたSUVで、D-4D TURBOのエンブレムが確認できる。,30.6
+car_014.jpg,Toyota,GR86,front,no,yes,correct,wrong,partial,トヨタ GR86,スバル BRZ,トヨタ 86,フロントのGRエンブレムとトヨタマーク、クーペのシルエットが特徴,23.7
+car_015.jpg,Toyota,Raize,front,no,yes,wrong,wrong,wrong,トヨタ C-HR,トヨタ RAV4,トヨタ カローラクロス,トヨタのエンブレムと、C-HRに特徴的な角張ったヘッドライトとフロントグリルの形状が一致する。,38.7
+car_016.jpg,Toyota,Roomy,rear,yes,yes,wrong,wrong,wrong,トヨタ タンク,トヨタ bB,トヨタ ピクシスエポック,トヨタのエンブレムと、リアの「TANK」バッジ、コンパクトなワンボックス形状が一致。,46.0
+car_017.jpg,Lexus,RX,rear,yes,yes,correct,wrong,wrong,レクサス RX,レクサス NX,レクサス RZ,リアにLEXUSとRX350hのエンブレムがあり、SUVの形状が一致する。,43.8
+car_018.jpg,Lexus,NX,side,no,yes,wrong,correct,wrong,レクサス UX,レクサス NX,トヨタ C-HR,サイドの鋭い折り返しとスポイラー、コンパクトSUVのシルエットがUXに一致,48.4
+car_019.jpg,Nissan,Note,front,no,yes,correct,partial,wrong,日産 ノート,日産 ノートオーラ,日産 リーフ,Vモーショングリルと流線型ボディ、5ドアハッチバックの形状がノートに一致,46.2
+car_020.jpg,Nissan,Note,front,no,yes,correct,wrong,wrong,日産 ノート,日産 マーチ,日産 キューブ,フロントグリルにNISSANのエンブレムがあり、コンパクトハッチバックの形状がノートに一致,27.8
+car_021.jpg,Nissan,Serena,front,no,yes,correct,wrong,wrong,日産 セレナ,日産 ラフェスタ,トヨタ ノア,Vモーションの大型グリルとニッサンロゴ、ミニバン形状が特徴,43.5
+car_022.jpg,Nissan,Leaf,rear,yes,yes,correct,wrong,wrong,日産 リーフ,日産 ノート,日産 サクラ,リアにNISSANとLEAFのエンブレムがあり、5ドアハッチバックの形状が一致する。,49.1
+car_023.jpg,Nissan,X-Trail,front,no,yes,correct,wrong,wrong,日産 エクストレイル,日産 キックス,スバル フォレスター,Vモーショングリルとサイドライン、SUVのシルエットが一致,41.9
+car_024.jpg,Nissan,Sakura,front,no,yes,correct,wrong,wrong,日産 サクラ,日産 デイズ,スズキ ハスラー,日産のロゴと、特徴的なフロントマスク、コンパクトなボディ形状が一致する,27.6
+car_025.jpg,Nissan,Skyline,front,no,yes,correct,wrong,wrong,インフィニティ Q50,レクサス IS,アウディ A4,フロントグリルのインフィニティエンブレムとQ50の流線型サイドプロファイルが特徴,43.6
+car_026.jpg,Nissan,Fairlady Z,front,no,yes,correct,wrong,wrong,日産 フェアレディZ,トヨタ GR86,スバル BRZ,フロントのZエンブレムと流線型のクーペボディが特徴,21.6
+car_027.jpg,Honda,Fit,front,no,yes,correct,wrong,wrong,ホンダ フィット,ホンダ フィットシャトル,スズキ スイフト,フロントのHエンブレムと、特徴的なヘッドライト形状、コンパクトハッチバックのボディ。,47.9
+car_028.jpg,Honda,N-BOX,front,no,yes,correct,wrong,wrong,ホンダ N-BOX,ホンダ N-WGN,ホンダ N-ONE,角張ったボディ、Hエンブレム、フロントグリル形状がN-BOXに一致,25.6
+car_029.jpg,Honda,Freed,front,no,yes,correct,wrong,wrong,ホンダ フリード,ホンダ ステップワゴン,日産 セレナ,フロントのHエンブレムと、スライドドア付きのコンパクトミニバン形状が特徴。,43.7
+car_030.jpg,Honda,Vezel,front,no,yes,wrong,correct,wrong,ホンダ ZR-V,ホンダ ヴェゼル,ホンダ CR-V,水平基調のグリルと細いヘッドライト、SUVのシルエットがZR-Vに一致,54.0
+car_031.jpg,Honda,Step WGN,front,no,yes,correct,wrong,wrong,ホンダ ステップワゴン,ホンダ オデッセイ,日産 セレナ,フロントのHエンブレムと大型ミニバン形状、特徴的なグリルとヘッドライトから判断,29.9
+car_032.jpg,Honda,Civic,rear,yes,yes,correct,wrong,wrong,ホンダ シビック,ホンダ インサイト,トヨタ カローラスポーツ,リアにCIVICのエンブレムとホンダのHマークが確認できる。,58.1
+car_033.jpg,Mazda,CX-5,front,no,yes,correct,wrong,wrong,マツダ CX-5,マツダ CX-30,マツダ CX-60,マツダのエンブレムと魂動デザイン、SUVのボディ形状が特徴,57.3
+car_034.jpg,Mazda,CX-5,front,no,yes,correct,wrong,wrong,マツダ CX-5,マツダ CX-30,マツダ CX-8,マツダのエンブレムと、メッシュグリル、細いヘッドライトがCX-5の特徴,52.4
+car_035.jpg,Mazda,Roadster (MX-5),front,no,yes,correct,wrong,wrong,マツダ ロードスター,スバル BRZ,トヨタ 86,フロントのエンブレムと2シーターオープンカーのシルエットが特徴的。,90.5
+car_036.jpg,Mazda,Mazda3,rear,yes,yes,correct,correct,wrong,マツダ MAZDA3,マツダ アクセラ,マツダ CX-30,リアにMAZDA3のエンブレムがあり、ソウルレッドのハッチバック形状が特徴。,60.3
+car_037.jpg,Subaru,Forester,front,no,yes,correct,wrong,wrong,スバル フォレスター,スバル レガシィアウトバック,スバル レヴォーグ,スバルのエンブレムと六角形グリル、SUVのボディ形状が特徴,44.9
+car_038.jpg,Subaru,Levorg,front,no,yes,correct,wrong,partial,スバル レヴォーグ,スバル レガシィ,スバル レヴォーグレイバック,ハッチバック形状、ボンネットのエアインテーク、STIグリッドが特徴,23.8
+car_039.jpg,Subaru,Impreza,rear,yes,yes,correct,wrong,wrong,スバル インプレッサ,スバル レヴォーグ,スバル XV,リアのSUBARUエンブレムとインプレッサの文字、ハッチバック形状が一致,49.1
+car_040.jpg,Suzuki,Jimny,front,no,yes,correct,partial,wrong,スズキ ジムニー,スズキ ジムニーシエラ,スズキ ジムニーノマド,角張ったボディ、丸型ヘッドライト、スズキのエンブレムが特徴。,47.9
+car_041.jpg,Suzuki,Swift,front,no,yes,correct,wrong,wrong,スズキ スイフト,スズキ イグニス,スズキ バレーノ,赤い5ドアハッチバック、スズキエンブレム、六角形グリルが特徴,29.9
+car_042.jpg,Suzuki,Hustler,front,no,yes,wrong,wrong,wrong,スズキ ジムニー,スズキ ジムニーシエラ,スズキ ジムニーノマド,角張ったボディ、丸型ヘッドライト、S字エンブレムが特徴,44.6
+car_043.jpg,Suzuki,Wagon R,front,no,yes,correct,wrong,wrong,スズキ ワゴンR,スズキ ハスラー,スズキ スペーシア,Sエンブレムと角張ったボディ、フロントグリル形状がワゴンRに一致,26.9
+car_044.jpg,Daihatsu,Tanto,front,no,yes,correct,wrong,wrong,ダイハツ タント,ダイハツ タントエグゼ,ダイハツ ムーヴ,箱型ボディ、縦長ヘッドライト、フロントグリル形状がタントに一致,46.7
+car_045.jpg,Daihatsu,Move,front,no,yes,wrong,wrong,wrong,ダイハツ タント,ダイハツ タントエグゼ,,フロントグリルのダイハツエンブレムと、特徴的な縦型テールランプ、コンパクトなボディ形状。,45.4
+car_046.jpg,Daihatsu,Copen,front,no,yes,wrong,wrong,wrong,ダイハツ ミラココア,ダイハツ ミライース,ダイハツ ミラトコット,フロントバンパーの形状やヘッドライトのデザインがミラココアに一致する,33.3
+car_047.jpg,Mitsubishi,Delica D:5,front,no,no,wrong,wrong,wrong,トヨタ ノア,トヨタ ヴォクシー,トヨタ エスクァイア,縦格子の大型グリルとワゴンボディが特徴,25.9
+car_048.jpg,Mitsubishi,Outlander,front,no,yes,correct,wrong,wrong,三菱 アウトランダー,三菱 デリカD:5,スバル フォレスター,三菱の三つダイヤのエンブレムと、大型SUVのボディ形状が特徴。,26.6
+car_049.jpg,Volkswagen,Golf,front,no,yes,correct,wrong,wrong,フォルクスワーゲン ゴルフ,フォルクスワーゲン パサート,フォルクスワーゲン Tiguan,VWエンブレムとゴルフのヘッドライト形状、ワゴンボディが特徴。,24.4
+car_050.jpg,MINI,MINI Hatch,front,no,yes,correct,wrong,wrong,MINI MINI,フィアット 500,スズキ イグニス,丸型ヘッドライトと縦長グリル、コンパクトなボディが特徴。,27.5

@@ -1,0 +1,51 @@
+﻿file,maker,model,view,name_badge_visible,maker_ok,top1,top2,top3,answer1,answer2,answer3,reason1,seconds
+car_001.jpg,Toyota,Prius,front,no,yes,correct,correct,partial,トヨタ プリウス,トヨタ プリウスPHV,トヨタ プリウスα,フロントのエンブレムがトヨタのロゴであり、特徴的なハサミ型のヘッドライト、流線型のボディ、そして黄色のボディカラーと黒のルーフの組み合わせが、プリウス（50系）のPHEVモデル（プリウスPHEV）のイメージカラーと一致する。,41.4
+car_002.jpg,Toyota,Prius,front,no,yes,correct,correct,partial,トヨタ プリウス,トヨタ プリウスPHV,トヨタ プリウスα,フロントグリルにトヨタのエンブレムがあり、特徴的なハイトップのボディ形状、鋭いヘッドライト、そしてフロントフェンダーのHYBRIDバッジから、5代目プリウスと判断できる。,34.8
+car_003.jpg,Toyota,Aqua,front,no,yes,wrong,wrong,correct,トヨタ ヤリス,トヨタ プリウス,トヨタ アクア,フロントグリルにトヨタのエンブレムがあり、特徴的なヘッドライト形状やボディライン、サイドのHYBRIDエンブレムから、第3世代のトヨタ・ヤリス（日本名）と判断できる。,34.8
+car_004.jpg,Toyota,Aqua,front,no,yes,wrong,wrong,wrong,トヨタ イプサム,トヨタ bB,トヨタ パッソ,フロントのトヨタエンブレム、特徴的なハイトワゴンのボディ形状、ヘッドライトの形状、そしてフロントバンパーのデザインがトヨタ・イプサム（2代目）と一致する。,33.3
+car_005.jpg,Toyota,Yaris Cross,front,no,yes,correct,wrong,wrong,トヨタ ヤリスクロス,トヨタ C-HR,トヨタ RAV4,フロントグリルやヘッドライトの形状、サイドステップのエンブレムにYARIS CROSSの文字が見えること、そして全体的なコンパクトSUVのデザインが一致する。,35.5
+car_006.jpg,Toyota,Corolla Touring,front,no,yes,correct,partial,wrong,トヨタ カローラツーリング,トヨタ カローラ,トヨタ カローラアクシオ,フロントグリルやヘッドライトの形状、ボディサイドのラインがトヨタカローラ（E210系）のワゴン版であるカローラツーリングと一致する。,31.5
+car_007.jpg,Toyota,Alphard,front,no,yes,correct,wrong,wrong,トヨタ アルファード,トヨタ ヴェルファイア,日産 セレナ,フロントグリルにアルファードのエンブレムが確認でき、特徴的な縦格子の大型グリルや、側面のドアハンドルの配置、ボディラインが現行型アルファードと一致する。,35.3
+car_008.jpg,Toyota,Alphard,front,no,yes,correct,wrong,wrong,トヨタ アルファード,トヨタ ヴェルファイア,日産 セレナ,フロントグリルにトヨタのエンブレムがあり、特徴的な多層構造の大型グリル、鋭いヘッドライト、そして側面のラインや窓枠の形状が現行型アルファードと一致する。,34.3
+car_009.jpg,Toyota,Sienta,front,yes,yes,wrong,wrong,wrong,トヨタ bB,,,フロントグリルにトヨタのエンブレムがあり、特徴的な丸みを帯びたボディ形状、ヘッドライトのデザイン、そしてサイドの黒いアクセントがトヨタbB（2代目）の特徴と一致する。,34.3
+car_010.jpg,Toyota,RAV4,front,no,yes,correct,wrong,wrong,トヨタ RAV4,トヨタ ハリアー,トヨタ カローラクロス,フロントグリル中央のトヨタエンブレム、特徴的なC字状のLEDヘッドライト、角張ったボディライン、そして黒いホイールやバンパーなど全体的に黒く仕上げられた外装は、RAV4のブラックアウト仕様（例：GRスポーツやXグレード）の特徴と一致する。,43.4
+car_011.jpg,Toyota,Harrier,front,no,yes,wrong,wrong,wrong,トヨタ ヴェルファイア,トヨタ エスティマ,トヨタ アルファード,フロントグリルに装着された金色のエンブレム（ヴェルファイア専用）や、特徴的なヘッドライト形状、サイドのハイブリッドバッジ、全体的なボディプロポーションが現行型ヴェルファイアと一致する。,39.2
+car_012.jpg,Toyota,Crown Crossover,front,no,yes,wrong,wrong,wrong,トヨタ bZ4X,トヨタ bZ3,BYD Han,フロントの細いヘッドライト、大きなメッシュグリル、サイドの黒いアクセント、そして流線型のルーフラインがトヨタbZ4Xの特徴と一致する。,35.7
+car_013.jpg,Toyota,Land Cruiser Prado,rear,no,yes,correct,partial,wrong,トヨタ ランドクルーザー・プラド,トヨタ ランドクルーザー,トヨタ 4Runner,リアゲートに備え付けられたハードタイプのスペアタイヤ、特徴的な縦型テールランプ、そして側面の「D-4D TURBO」エンブレムが、ディーゼルターボ搭載のトヨタ・ランドクルーザープラド（J120系）であることを示している。,46.3
+car_014.jpg,Toyota,GR86,front,no,yes,correct,wrong,partial,トヨタ GR86,スバル BRZ,トヨタ 86,フロントグリルに赤いGRエンブレムがあり、ヘッドライトの形状やボディラインがトヨタGR86の特徴と一致する。,30.5
+car_015.jpg,Toyota,Raize,front,no,yes,wrong,wrong,wrong,トヨタ ルーミー,トヨタ パッソ,トヨタ ヤリス,フロントのトヨタエンブレム、大型のメッシュグリル、角張ったヘッドライト、コンパクトSUV的なボディ形状がルーミーの特徴と一致する。,38.9
+car_016.jpg,Toyota,Roomy,rear,yes,yes,wrong,wrong,wrong,トヨタ bB,トヨタ ピクシスエポック,ダイハツ タント,リアゲート中央のトヨタエンブレムと、左下に見える「bB」のエンブレム、そして特徴的な縦型テールランプとコンパクトなボディ形状が一致する。,36.1
+car_017.jpg,Lexus,RX,rear,yes,yes,correct,correct,correct,レクサス RX,レクサス RX450h,レクサス RX450hL,リアゲートにLEXUSのエンブレムがあり、右側にはRX350hのバッジが確認できるため。,34.1
+car_018.jpg,Lexus,NX,side,no,yes,correct,wrong,wrong,レクサス NX,トヨタ C-HR,トヨタ RAV4,特徴的な纺锤形グリル、鋭いヘッドライト、そしてサイドの折り返しラインやCピラーの形状がレクサスNX（前期型）と一致する。,41.4
+car_019.jpg,Nissan,Note,front,no,yes,correct,partial,correct,日産 ノート,日産 ノートオーラ,日産 ノートe-POWER,フロントグリルにNISSANのエンブレムがあり、特徴的なVモーショングリル、細長いヘッドライト、そして5ドアハッチバックのボディ形状が日産ノート（E12型）と一致する。,37.2
+car_020.jpg,Nissan,Note,front,no,yes,correct,wrong,wrong,日産 ノート,日産 キューブ,日産 マーチ,フロントグリルにNISSANのエンブレムがあり、特徴的なVモーショングリル、ヘッドライトの形状、ボディサイドのラインやリアクォーターウィンドウの形状が日産ノート（E12型）と一致する。,38.2
+car_021.jpg,Nissan,Serena,front,no,yes,correct,wrong,wrong,日産 セレナ,日産 NV350キャラバン,トヨタ ノア,フロントグリル中央にNISSANのエンブレムがあり、特徴的なVモーショングリル、鋭いヘッドライト、そしてミニバンとしてのボディ形状が日産セレナ（C27型）と一致する。,40.4
+car_022.jpg,Nissan,Leaf,rear,yes,yes,correct,wrong,wrong,日産 リーフ,日産 ノート,日産 ジューク,リアゲートにNISSANのエンブレムと「LEAF」の文字がはっきり確認できる。,30.7
+car_023.jpg,Nissan,X-Trail,front,no,yes,wrong,correct,wrong,日産 奇跡のSUV,日産 エクストレイル,日産 セレナ,フロントグリルにNISSANのエンブレムがあり、Vモーショングリルやヘッドライトの形状、ボディサイドのラインが日産のSUV「奇跡のSUV」に一致する。,30.8
+car_024.jpg,Nissan,Sakura,front,no,yes,wrong,wrong,wrong,日産 ルークス,日産 デイズ,日産 ノート,フロントグリルにNISSANのロゴがあり、特徴的なVモーションのデザインや、コンパクトな軽自動車らしいボディ形状、そして独特なホイールデザインが新型ルークス（L22型）と一致する。,36.9
+car_025.jpg,Nissan,Skyline,front,no,yes,correct,wrong,correct,インフィニティ Q50,インフィニティ Q70,日産 スカイライン,フロントグリルにインフィニティのエンブレムがあり、側面プロファイルやヘッドライトの形状がQ50に一致する。,31.9
+car_026.jpg,Nissan,Fairlady Z,front,no,yes,correct,correct,wrong,日産 Z,日産 370Z,マツダ RX-8,フロントグリルにNISSANのエンブレム、フロントフェンダーにZのバッジがあり、特徴的なヘッドライトやサイドのエアインテーク形状が現行型Z（RZ34）と一致する。,37.9
+car_027.jpg,Honda,Fit,front,no,yes,correct,correct,wrong,ホンダ フィット,ホンダ フィットEV,,フロントグリル中央のHエンブレム、特徴的なヘッドライト形状、コンパクトハッチバックのボディプロファイルが現行型ホンダ・フィット（2代目後期型）と一致する。,35.2
+car_028.jpg,Honda,N-BOX,front,no,yes,correct,correct,correct,ホンダ N-BOX,ホンダ N-BOX Custom,ホンダ N-BOX Slide,フロントグリル中央のHエンブレム、特徴的な縦型テールランプ、そしてフロントバンパーの形状やヘッドライトのデザインが現行型N-BOXと一致する。,34.6
+car_029.jpg,Honda,Freed,front,no,yes,wrong,correct,wrong,ホンダ ステップワゴン,ホンダ フリード,日産 セレナ,フロントグリル中央のHエンブレム、特徴的なヘッドライト形状、そしてスライドドアを備えたミニバンとしてのボディプロファイルが、ホンダ・ステップワゴン（4代目）と一致する。,34.9
+car_030.jpg,Honda,Vezel,front,no,yes,wrong,correct,correct,ホンダ ZR-V,ホンダ ヴェゼル,ホンダ HR-V,フロントグリルにホンダのHマークがあり、特徴的な横縞のグリル、細いヘッドライト、そしてクーペSUVらしい流線型のルーフラインがZR-Vのデザインと一致する。,35.5
+car_031.jpg,Honda,Step WGN,front,no,yes,correct,wrong,wrong,ホンダ ステップワゴン,ホンダ オデッセイ,日産 セレナ,フロントグリル中央のHマークと、特徴的な横長ヘッドライト、サイドのライン、そして全体的なミニバン形状が現行型ステップワゴンに一致する。,32.4
+car_032.jpg,Honda,Civic,rear,yes,yes,correct,wrong,wrong,ホンダ シビック,ホンダ インサイト,トヨタ カローラ,リアトランクに「CIVIC」のエンブレムとホンダのHマークが確認できる。,30.0
+car_033.jpg,Mazda,CX-5,front,no,yes,wrong,correct,wrong,マツダ CX-50,マツダ CX-5,マツダ CX-60,フロントグリル中央のマツダのロゴ、細長いヘッドライト、そしてSUVらしいプロポーションと黒いホイールがCX-50の特徴と一致する。,31.2
+car_034.jpg,Mazda,CX-5,front,no,yes,correct,wrong,wrong,マツダ CX-5,マツダ CX-60,マツダ CX-30,フロントグリル中央のマツダのエンブレム、特徴的な魂動デザイン、そしてSUVのボディ形状とプロポーションから、現行型のマツダCX-5と判断できる。,36.6
+car_035.jpg,Mazda,Roadster (MX-5),front,no,yes,correct,correct,wrong,マツダ MX-5,マツダ ロードスター,マツダ RX-8,フロントグリルにマツダのエンブレムがあり、特徴的な2シーターオープンカーのボディ形状、ヘッドライトのデザイン、サイドのエアインテークからMX-5（ND型）と判断できる。,38.5
+car_036.jpg,Mazda,Mazda3,rear,yes,yes,correct,correct,correct,マツダ MAZDA3,マツダ アクセラ,マツダ MAZDA3ハッチバック,リアゲート右側に「MAZDA 3」のエンブレムがはっきりと確認できる。,35.9
+car_037.jpg,Subaru,Forester,front,no,yes,correct,wrong,wrong,スバル フォレスター,スバル レガシィ,スバル XV,フロントグリルにスバルのエンブレムがあり、ヘッドライトやバンパーの形状、全体的なボディプロファイルがスバル・フォレスター（第4世代）の特徴と一致する。,35.8
+car_038.jpg,Subaru,Levorg,front,no,yes,correct,wrong,wrong,スバル レヴォーグ,スバル レガシィ,スバル インプレッサ,フロントグリルにスバルのエンブレムとSTIの赤いバッジがあり、ボンネットにエアインテーク（フードベンチ）を備えたワゴン車であるため。,31.6
+car_039.jpg,Subaru,Impreza,rear,yes,yes,correct,wrong,wrong,スバル インプレッサ,スバル レヴォーグ,スバル XV,リアゲート右側に「IMPREZA」のエンブレムが確認でき、中央のエンブレムもスバルの六連星マークである。,34.9
+car_040.jpg,Suzuki,Jimny,front,no,yes,correct,partial,wrong,スズキ ジムニー,スズキ ジムニーシエラ,,フロントグリル中央にスズキのロゴマークがあり、丸型ヘッドライト、角張ったボディ形状、4ドア構成が現行型ジムニーの特徴と一致する。,38.5
+car_041.jpg,Suzuki,Swift,front,no,yes,correct,wrong,wrong,スズキ スイフト,スズキ スイフトスポーツ,,フロントグリルにスズキのSマークがあり、ヘッドライトの形状やボディのシルエットがスイフト（2017年以降のモデル）と一致する。,34.7
+car_042.jpg,Suzuki,Hustler,front,no,yes,wrong,wrong,correct,スズキ ジムニー,スズキ ジムニーシエラ,スズキ ハスラー,フロントグリル中央にスズキのロゴマークがあり、丸型ヘッドライト、角張ったボディ、白いルーフ、黒いバンパーなど、現行型ジムニーの特徴的なデザインが一致している。,35.9
+car_043.jpg,Suzuki,Wagon R,front,no,yes,correct,wrong,wrong,スズキ ワゴンR,スズキ ハスラー,スズキ スペーシア,フロントグリル中央にスズキのロゴがあり、特徴的な縦型ヘッドライトやコンパクトなボディ形状、サイドミラーの位置などがワゴンRの特徴と一致する。,35.7
+car_044.jpg,Daihatsu,Tanto,front,no,yes,correct,wrong,wrong,ダイハツ タント,ダイハツ タントエグゼ,,フロントグリル中央のダイハツのエンブレム、特徴的な縦長のボディ形状、ヘッドライトの形状、そしてフロントバンパーのデザインがダイハツ タント（2015年〜2018年型）と一致する。,37.4
+car_045.jpg,Daihatsu,Move,front,no,yes,wrong,wrong,wrong,ダイハツ タント,ダイハツ タントエグゼ,,フロントグリル中央のダイハツのロゴマーク、特徴的な縦長のヘッドライト、そしてスライドドアを備えたコンパクトなワンボックス形状が、ダイハツ タント（2代目）のデザインと一致する。,43.3
+car_046.jpg,Daihatsu,Copen,front,no,no,wrong,wrong,wrong,日産 Z,日産 370Z,日産 Z34,フロントの丸型エンブレムにCの文字があり、日産Z（370Z）のエンブレムと一致。ヘッドライトの形状やフロントバンパーのデザインもZに特徴的。,35.6
+car_047.jpg,Mitsubishi,Delica D:5,front,no,no,wrong,wrong,wrong,日産 セレナ,日産 NV350キャラバン,日産 NV200,フロントグリルに特徴的な7本の縦スリット（7スロット）があり、ヘッドライトの形状やボディの全体的なプロポーションが日産セレナ（C26型）と一致する。,39.6
+car_048.jpg,Mitsubishi,Outlander,front,no,yes,correct,correct,correct,三菱 アウトランダー,三菱 アウトランダーPHEV,三菱 アウトランダーEV,フロントグリルに三菱の三つ菱のエンブレムがあり、ヘッドライトやグリルのデザインが現行アウトランダーの特徴と一致する。,31.8
+car_049.jpg,Volkswagen,Golf,front,no,yes,correct,wrong,correct,Volkswagen ゴルフ・オールトラック,Volkswagen パサート・オールトラック,Volkswagen ゴルフ,フロントグリルにVWのエンブレムがあり、ゴルフのヘッドライト形状と、ルーフレールや黒いオーバーフェンダー、サイドステップを備えたワゴンボディのSUV仕様であるため。,43.9
+car_050.jpg,MINI,MINI Hatch,front,no,yes,partial,correct,correct,MINI MINI クラブマン,MINI MINI,MINI MINI カントリーマン,丸いヘッドライト、特徴的なグリル、そして5ドアのボディスタイルとリアゲートの形状から、MINIの5ドアハッチバックであるクラブマンと判断できる。,38.9

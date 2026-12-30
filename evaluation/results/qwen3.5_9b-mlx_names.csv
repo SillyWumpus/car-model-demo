@@ -1,0 +1,51 @@
+﻿file,maker,model,view,name_badge_visible,maker_ok,top1,top2,top3,answer1,answer2,answer3,reason1,seconds
+car_001.jpg,Toyota,Prius,front,no,yes,partial,correct,wrong,トヨタ プリウスα,トヨタ プリウス,トヨタ カローラツーリング,特徴的な流線型ボディと「T」字型のフロントグリルデザインが、2016年以降の日本仕様プリウスα（PHV）の特徴と一致する。,19.8
+car_002.jpg,Toyota,Prius,front,no,yes,partial,correct,wrong,トヨタ プリウスα,トヨタ プリウス,トヨタ カローラツーリング,フロントグリル形状と「HYBRID」バッジ、全体的なデザインが2016年以降の日本仕様プリウスαに一致する。,19.5
+car_003.jpg,Toyota,Aqua,front,no,yes,wrong,correct,wrong,トヨタ ヤリス,トヨタ アクア,トヨタ カローラツーリング,フロントグリル形状とヘッドライトデザインが2018年以降のトヨタ・ヤリス（ハイブリッドモデル）の特徴と一致している。,19.3
+car_004.jpg,Toyota,Aqua,front,no,yes,wrong,wrong,wrong,トヨタ ヤリス,トヨタ カローラアクシオ,トヨタ パッソ,フロントグリル形状とヘッドライトデザインがトヨタ・ヤリスの特徴と一致している。,16.4
+car_005.jpg,Toyota,Yaris Cross,front,no,yes,correct,wrong,wrong,トヨタ ヤリスクロス,トヨタ カローラクロス,トヨタ C-HR,フロントグリル形状とヘッドライトデザインがヤリスクロスの特徴的デザインである。,17.1
+car_006.jpg,Toyota,Corolla Touring,front,no,yes,wrong,correct,wrong,トヨタ カローラスポーツ,トヨタ カローラツーリング,トヨタ カローラアクシオ,フロントグリルとヘッドライトのデザインがカローラスポーツの特徴的な形状に一致している。,17.5
+car_007.jpg,Toyota,Alphard,front,no,yes,correct,wrong,wrong,トヨタ アルファード,トヨタ ヴェルファイア,トヨタ エスティマ,フロントグリルの形状とサイドプロファイルがアルファードの特徴,17.9
+car_008.jpg,Toyota,Alphard,front,no,yes,wrong,correct,wrong,トヨタ エスティマ,トヨタ アルファード,トヨタ ヴェルファイア,フロントグリルの横長のLEDヘッドライトと、大型のメッシュグリルが特徴的なデザイン。また、サイドドアハンドルが2つあるミニバン形状は、トヨタのエスティマ（またはアルファード/ヴェルファイア）に一致する。,20.0
+car_009.jpg,Toyota,Sienta,front,yes,yes,wrong,wrong,wrong,トヨタ bZ4X,トヨタ ヤリス,トヨタ カローラアクシオ,前面グリルにトヨタのロゴがあり、特徴的なLEDヘッドライトと角張ったデザインがbZ4Xの特徴である。,19.3
+car_010.jpg,Toyota,RAV4,front,no,yes,correct,wrong,wrong,トヨタ RAV4,トヨタ カローラクロス,トヨタ ハイラックス,フロントグリル形状、ヘッドライトデザイン、車体プロポーションが2023年式以降のトヨタ RAV4と一致する。,19.1
+car_011.jpg,Toyota,Harrier,front,no,yes,correct,wrong,wrong,トヨタ ハリアーハイブリッド,トヨタ RAV4,,フロントグリルに「H」のエンブレムと「HYBRID」バッジがあり、レクサスRXとは異なるデザイン。日本市場で販売されているハリアーハイブリッドの特徴（LEDヘッドライト形状、バンパーデザイン）が一致する。,23.8
+car_012.jpg,Toyota,Crown Crossover,front,no,yes,wrong,wrong,correct,トヨタ カローラスポーツ,トヨタ カローラツーリング,トヨタ クラウンクロスオーバー,流線型のクーペハッチバック形状と特徴的なグリルデザインがカローラスポーツのデザインに一致している,21.1
+car_013.jpg,Toyota,Land Cruiser Prado,rear,no,yes,correct,partial,wrong,トヨタ ランドクルーザープラド,トヨタ ランドクルーザー,トヨタ ハイラックス,後部ドアの形状、リアフェンダーのデザイン、D-4D TURDOエンブレムがランドクルーザープラドの特徴と一致する。,20.8
+car_014.jpg,Toyota,GR86,front,no,yes,correct,partial,wrong,トヨタ GR86,トヨタ 86,レクサス RC,フロントグリルに「GR」バッジがあり、2ドアクーペのスタイリングはトヨタのスポーツカーであるGR86の特徴と一致する。,18.6
+car_015.jpg,Toyota,Raize,front,no,yes,wrong,wrong,wrong,トヨタ ヤリスクロス,トヨタ カローラクロス,トヨタ アクア,フロントグリルとヘッドライトのデザインがヤリスクロスの特徴的である。,19.3
+car_016.jpg,Toyota,Roomy,rear,yes,yes,wrong,wrong,wrong,トヨタ アクア,トヨタ ヤリス,トヨタ カローラアクシオ,後部ドアの形状とテールランプデザインがトヨタ・アクアの典型的なデザインに一致している。,18.4
+car_017.jpg,Lexus,RX,rear,yes,yes,correct,wrong,wrong,レクサス RX 350h,,,トランク上部に「LEXUS」ロゴと「RX350h」バッジが明確に表示されているため、車種名はRX 350hである。,60.9
+car_018.jpg,Lexus,NX,side,no,yes,correct,wrong,wrong,レクサス NX,トヨタ C-HR,BMW X1,フロントグリルのスピンドルデザインと流線型のサイドプロファイルがNXの特徴,17.7
+car_019.jpg,Nissan,Note,front,no,yes,correct,partial,wrong,日産 ノート,日産 ノートオーラ,日産 アリア,フロントグリルの横縞デザインとヘッドライト形状が日産の「V-Motion」グリルを特徴とするノート（特に2019年以降のモデル）に一致する。,19.9
+car_020.jpg,Nissan,Note,front,no,yes,correct,wrong,wrong,日産 ノート,日産 デイズ,日産 モコ,フロントグリルにNISSANのロゴがあり、車体形状がコンパクトハッチバックであること、サイドドアのデザインから日産ノートの外観と一致する。,19.1
+car_021.jpg,Nissan,Serena,front,no,yes,wrong,wrong,wrong,日産 エルグランド,トヨタ アルファード,トヨタ ヴェルファイア,フロントグリルに日産のロゴがあり、大型ミニバンの特徴的なデザインである。,18.3
+car_022.jpg,Nissan,Leaf,rear,yes,yes,correct,wrong,correct,日産 リーフ,日産 アリア,輸入車 Nissan Leaf (輸入車),トランクの左側に「LEAF」という文字が明確に表示されており、日産のEV車種であることが確認できる。,20.0
+car_023.jpg,Nissan,X-Trail,front,no,yes,correct,wrong,wrong,日産 エクストレイル,日産 キックス,輸入車 トヨタ ランドクルーザープラド,フロントグリルのVモーションデザインとヘッドライト形状が、2018年以降の日本仕様エクストレイルの特徴と一致する。,18.7
+car_024.jpg,Nissan,Sakura,front,no,yes,wrong,wrong,wrong,日産 モコ,日産 アリア,日産 デイズ,フロントグリルにNISSANロゴがあり、コンパクトなボディ形状と特徴的なホイールデザインが日産モコのデザインと一致する。,19.4
+car_025.jpg,Nissan,Skyline,front,no,yes,correct,wrong,wrong,インフィニティ Q50ハイブリッド,レクサス ES,トヨタ カローラツーリング,フロントグリルにインフィニティのロゴがあり、サイドに「HYBRID」表記があるため。,17.3
+car_026.jpg,Nissan,Fairlady Z,front,no,yes,correct,wrong,wrong,日産 フェアレディZ,日産 GT-R,輸入車 ニッサン・370Z,サイドの「Z」エンブレムと特徴的なヘッドライト形状が、日産のスポーツクーペであるフェアレディZ（Z34）を強く示唆している。,19.3
+car_027.jpg,Honda,Fit,front,no,yes,correct,wrong,wrong,ホンダ フィット,ホンダ N-BOX,ホンダ ライフ,フロントグリルにホンダのロゴがあり、コンパクトハッチバックの形状であること。,17.4
+car_028.jpg,Honda,N-BOX,front,no,yes,correct,wrong,wrong,ホンダ N-BOX,ホンダ N-WGN,ホンダ N-ONE,前面グリルに「H」ロゴがあり、日本市場で販売されている特徴的なデザイン。,19.7
+car_029.jpg,Honda,Freed,front,no,yes,wrong,wrong,wrong,ホンダ ステップワゴン,ホンダ オデッセイ,ホンダ ヴェゼル,フロントグリルに横長のクローム装飾とHロゴ、ヘッドライト形状がステップワゴンの特徴,17.3
+car_030.jpg,Honda,Vezel,front,no,yes,wrong,wrong,wrong,ホンダ ZR-V,ホンダ WR-V,トヨタ C-HR,フロントグリルの横縞デザインと流線型のサイドプロファイルが、ホンダのZR-Vの特徴と一致する。,18.0
+car_031.jpg,Honda,Step WGN,front,no,yes,correct,wrong,wrong,ホンダ ステップワゴン,ホンダ オデッセイ,トヨタ エスティマ,フロントグリルにホンダのロゴがあり、日本市場で販売されているミニバンの特徴的なデザイン（大型グリル、LEDヘッドライト、サイドドアハンドル）が確認できる。,22.0
+car_032.jpg,Honda,Civic,rear,yes,yes,correct,wrong,wrong,ホンダ シビック,ホンダ アコード,輸入車 フォルクスワーゲン・ゴルフ,トランクに「CIVIC」と書かれているため。,17.4
+car_033.jpg,Mazda,CX-5,front,no,yes,wrong,wrong,wrong,マツダ CX-50,マツダ CX-90,マツダ CX-70,フロントグリルのメッシュデザインとマツダのロゴが確認できる。,18.4
+car_034.jpg,Mazda,CX-5,front,no,yes,correct,wrong,wrong,マツダ CX-5,マツダ CX-60,輸入車 BMW X3,フロントグリルにマツダのロゴがあり、その形状とヘッドライトデザインがCX-5の特徴と一致する。,21.1
+car_035.jpg,Mazda,Roadster (MX-5),front,no,yes,correct,correct,correct,マツダ ロードスター,マツダ MX-5 RF,マツダ ロードスター RF,フロントグリルにマツダのロゴがあり、オープンカーの形状と特徴的なヘッドライトデザインからマツダ・ロードスターと判断できる。,19.9
+car_036.jpg,Mazda,Mazda3,rear,yes,yes,correct,correct,wrong,マツダ MAZDA3,マツダ アクセラ,輸入車 フォルクスワーゲン・ゴルフ,トランク上部に「MAZDA 3」の文字が明確に表示されており、マツダのロゴも確認できる。,18.7
+car_037.jpg,Subaru,Forester,front,no,yes,correct,wrong,wrong,スバル フォレスター,スバル レヴォーグ,輸入車 フォード・エスコート,フロントグリルに星型ロゴがあり、角張ったヘッドライトとバンパーのデザインが特徴的。,17.2
+car_038.jpg,Subaru,Levorg,front,no,yes,correct,wrong,wrong,スバル レヴォーグ,スバル レガシィアウトバック,輸入車 フォルクスワーゲン アートトラック,フロントグリルに「STI」バッジがあり、ボンネットのエアインテークやスポーティなデザインが特徴的であるため。,16.9
+car_039.jpg,Subaru,Impreza,rear,yes,yes,correct,wrong,wrong,スバル インプレッサ,スバル レヴォーグレイバック,輸入車 フォルクスワーゲン ポロ,リアの形状、特に尾灯のデザインと「IMPREZA」のエンブレムが確認できるため。,19.1
+car_040.jpg,Suzuki,Jimny,front,no,yes,correct,partial,wrong,スズキ ジムニー,スズキ ジムニーシエラ,スズキ ワゴンR,角張った箱型ボディ、丸いヘッドライト、黒いバンパーとグリル、そしてフロントグリル中央のスズキのロゴが特徴的である。,20.3
+car_041.jpg,Suzuki,Swift,front,no,yes,correct,wrong,wrong,スズキ スイフト,スズキ ソリオ,輸入車 フォルクスワーゲン ポロ,フロントグリルに「S」のロゴがあり、ヘッドライト形状やボンネットラインがスイフトの特徴と一致する。,20.7
+car_042.jpg,Suzuki,Hustler,front,no,yes,wrong,wrong,wrong,スズキ ジムニー,,,角張った箱型ボディと丸いヘッドライトが特徴的なデザインで、日本では「ジムニー」として販売されている。,56.6
+car_043.jpg,Suzuki,Wagon R,front,no,yes,wrong,wrong,wrong,スズキ アルトラパン,スズキ アルトワークス,ダイハツ タフト,フロントグリルに「S」のロゴがあり、小型バン特有の角張ったデザインと黄色いナンバープレートが特徴的であるため。,19.1
+car_044.jpg,Daihatsu,Tanto,front,no,yes,wrong,correct,wrong,ダイハツ タフト,ダイハツ タント,ダイハツ ムーヴコンテ,フロントグリル中央のロゴがダイハツのエンブレムであり、車体の形状はミニバンタイプの「タフト」に一致する。,20.8
+car_045.jpg,Daihatsu,Move,front,no,yes,wrong,wrong,wrong,ダイハツ タフト,ダイハツ キャスト,三菱 eKワゴン,フロントグリルにダイハツのロゴがあり、コンパクトなミニバン形状であること、サイドドアハンドルが2つあることから、日本市場で販売されている「タフト」であると判断できる。,20.5
+car_046.jpg,Daihatsu,Copen,front,no,no,wrong,wrong,wrong,日産 フェアレディZ,日産 フェアレディZ NISMO,日産 フェアレディZ GT-R,フロントグリルとヘッドライトのデザインが日産のスポーツカーの特徴を反映しており、特にZシリーズのスタイルに似ている。,20.5
+car_047.jpg,Mitsubishi,Delica D:5,front,no,no,wrong,wrong,wrong,マツダ MPV,トヨタ エスティマ,日産 キャラバン,フロントグリルの縦格子デザインとヘッドライト形状がマツダのMPVの特徴,18.8
+car_048.jpg,Mitsubishi,Outlander,front,no,yes,correct,correct,wrong,三菱 アウトランダーPHEV,三菱 アウトランダー,輸入車 テスラ モデルY,フロントグリルに三菱のロゴがあり、LEDヘッドライトとダイナミックなデザインが特徴的。,20.1
+car_049.jpg,Volkswagen,Golf,front,no,yes,correct,wrong,correct,フォルクスワーゲン ゴルフワゴン,フォルクスワーゲン ゴルフアバント,フォルクスワーゲン ゴルフヴァリアント,フロントグリルにVWロゴがあり、車体形状がステーションワゴンであること、サイドミラーやホイールデザインからゴルフワゴンと判断できる。,21.6
+car_050.jpg,MINI,MINI Hatch,front,no,yes,partial,wrong,wrong,MINI クラブマン,BMW 1シリーズ,MINI クロスオーバー,丸いヘッドライトとボンネットの形状がミニの特徴的デザインであり、日本市場で販売されているモデル名は「クラブマン」である。,22.6

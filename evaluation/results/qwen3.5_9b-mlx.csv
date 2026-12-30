@@ -1,0 +1,51 @@
+﻿file,maker,model,view,name_badge_visible,maker_ok,top1,top2,top3,answer1,answer2,answer3,reason1,seconds
+car_001.jpg,Toyota,Prius,front,no,yes,correct,correct,wrong,トヨタ プリウスPHV,トヨタ プリウス（ガソリン）,トヨタ カローラツーリング,特徴的な流線型ボディと「T」字型のグリル、黒いルーフがPHVの特徴,10.1
+car_002.jpg,Toyota,Prius,front,no,yes,correct,wrong,wrong,トヨタ プリウス,トヨタ ハイブリッド車 プリウス,トヨタ アクア,特徴的な流線型ボディ、前面の鋭いヘッドライトデザイン、サイドミラー形状が2016年以降のプリウス（XA50）に一致する。,14.1
+car_003.jpg,Toyota,Aqua,front,no,yes,wrong,correct,wrong,トヨタ ヤリスハイブリッド,トヨタ アクア,,フロントグリル形状、ヘッドライトデザイン、サイドミラーの形が2016年以降の日本仕様ヤリスハイブリッドと一致,11.7
+car_004.jpg,Toyota,Aqua,front,no,yes,wrong,correct,wrong,トヨタ ヤリス,トヨタ アクア,トヨタ ヤリス（旧型）,フロントグリル形状、ヘッドライトデザイン、サイドプロファイルが2018年以降の日本仕様ヤリスと一致する。,13.7
+car_005.jpg,Toyota,Yaris Cross,front,no,yes,wrong,wrong,wrong,トヨタ RAV4,トヨタ C-HR,トヨタ ヤリスクロスオーバー,フロントグリル形状、ヘッドライトデザイン、ホイール样式が2023年以降の日本仕様RAV4と一致,11.6
+car_006.jpg,Toyota,Corolla Touring,front,no,yes,wrong,wrong,wrong,トヨタ アリア,トヨタ アクア,トヨタ ヤリス,フロントグリル形状とヘッドライトデザインがアリアの特徴,9.0
+car_007.jpg,Toyota,Alphard,front,no,yes,wrong,correct,wrong,トヨタ エスティマ,トヨタ アルファード,トヨタ ノア/ヴォクシー,フロントグリルのデザインとサイドプロファイルが2023年式エスティマの特徴,11.2
+car_008.jpg,Toyota,Alphard,front,no,yes,wrong,correct,wrong,トヨタ エスティマ,トヨタ アルファード,トヨタ ヴェルファイア,フロントグリル形状とサイドプロファイルが2024年式エスティマの特徴,10.2
+car_009.jpg,Toyota,Sienta,front,yes,yes,wrong,correct,wrong,トヨタ bB,トヨタ Sienta,トヨタ Roomy,前面グリルとヘッドライト形状がトヨタの小型EV車「bB」の特徴的なデザイン,10.5
+car_010.jpg,Toyota,RAV4,front,no,yes,correct,correct,correct,トヨタ RAV4,トヨタ RAV4 プレミアムエディション,トヨタ RAV4 アドベンチャーエディション,フロントグリル形状、ヘッドライトデザイン、ホイール样式が2023年以降の日本仕様RAV4と一致,11.3
+car_011.jpg,Toyota,Harrier,front,no,yes,correct,wrong,wrong,トヨタ ハリアーハイブリッド,トヨタ RAV4,,フロントグリルのデザインと「HYBRID」バッジ、サイドプロファイルが2023年以降の日本仕様ハリアーに一致,11.7
+car_012.jpg,Toyota,Crown Crossover,front,no,yes,wrong,wrong,wrong,Toyota bZ4X,Lexus RZ,Subaru Solterra,特徴的なグリル形状と流線型のデザインがトヨタのEVモデルに一致,9.7
+car_013.jpg,Toyota,Land Cruiser Prado,rear,no,yes,partial,correct,partial,トヨタ ランドクルーザー200系,トヨタ ランドクルーザープラド,トヨタ ランドクルーザー300系,後部スペアタイヤの形状、テールランプデザイン、D4D TURBOエンブレムから判断,12.2
+car_014.jpg,Toyota,GR86,front,no,yes,correct,wrong,partial,トヨタ GR86,トヨタ GRヤリス,トヨタ 86,フロントグリルに「GR」バッジがあり、特徴的なヘッドライト形状とクーペボディが該当車種の特徴,10.1
+car_015.jpg,Toyota,Raize,front,no,yes,wrong,wrong,wrong,トヨタ Sienta,トヨタ Yaris,トヨタ Corolla Cross,フロントグリルとヘッドライト形状がSientaの特徴,12.0
+car_016.jpg,Toyota,Roomy,rear,yes,yes,wrong,wrong,wrong,トヨタ アクアスターレット,トヨタ バックス,トヨタ ノア,後部ドアに「AQUA STARLET」のエンブレムがあり、トヨタのロゴも確認できる。,11.6
+car_017.jpg,Lexus,RX,rear,yes,yes,correct,correct,wrong,LEXUS RX 350h,LEXUS RX,TOYOTA RAV4,後部トランクに「LEXUS」と「RX350h」のバッジが明確に表示されているため。,12.1
+car_018.jpg,Lexus,NX,side,no,yes,correct,wrong,wrong,LEXUS NX,LEXUS RX,LEXUS UX,フロントグリルのスピンドルデザインとサイドプロファイルがNXの特徴,11.2
+car_019.jpg,Nissan,Note,front,no,yes,correct,correct,correct,NISSAN ノート e-POWER,NISSAN ノート,NISSAN ノート e-POWER（2020年型）,フロントグリルのVモーションデザインとLEDヘッドライト形状が、2020年以降の日本仕様ノートe-POWERの特徴と一致する。,13.6
+car_020.jpg,Nissan,Note,front,no,yes,correct,wrong,correct,NISSAN ノート,NISSAN マーチ,NISSAN ノートe-POWER,フロントグリルにNISSANロゴがあり、車体形状がコンパクトハッチバックであること,10.7
+car_021.jpg,Nissan,Serena,front,no,yes,correct,wrong,wrong,NISSAN SERENA,NISSAN MURANO,TOYOTA NOAH,フロントグリルにNISSANロゴがあり、V型3列シートMPVのデザインが特徴的,11.1
+car_022.jpg,Nissan,Leaf,rear,yes,yes,correct,wrong,wrong,NISSAN LEAF,NISSAN Ariya,TOYOTA bZ4X,後部トランクに「LEAF」と「NISSAN」のロゴが明確に表示されているため。,12.7
+car_023.jpg,Nissan,X-Trail,front,no,yes,correct,wrong,wrong,NISSAN X-TRAIL,NISSAN QASHQAI,TOYOTA RAV4,フロントグリルのVマークとヘッドライト形状がX-TRAILの特徴,9.6
+car_024.jpg,Nissan,Sakura,front,no,yes,wrong,wrong,wrong,NISSAN e-POWER,NISSAN e-KICKS,NISSAN LEAF,フロントグリルにNISSANロゴがあり、EVらしいデザインだがハイブリッド（e-POWER）のモデルであることが示唆される。,12.1
+car_025.jpg,Nissan,Skyline,front,no,yes,wrong,wrong,wrong,インフィニティ Q70ハイブリッド,インフィニティ Q70Sハイブリッド,インフィニティ Q70ルックス,フロントグリルの楕円形エンブレム、流線型のボディライン、サイドの「HYBRID」バッジが特徴的,13.2
+car_026.jpg,Nissan,Fairlady Z,front,no,yes,correct,wrong,wrong,NISSAN 370Z,NISSAN GT-R,NISSAN 350Z,フロントグリルに「N」ロゴ、サイドの「Z」バッジ、特徴的なヘッドライト形状が370Zを指す。,11.3
+car_027.jpg,Honda,Fit,front,no,yes,wrong,correct,wrong,ホンダ フィットシャトル,ホンダ フィット,ホンダ N-BOX,小型ハッチバックの形状とフロントグリルに「H」ロゴ、ヘッドライトデザインが特徴的,10.6
+car_028.jpg,Honda,N-BOX,front,no,yes,correct,wrong,wrong,ホンダ N-BOX,ホンダ N-ONE,スズキ アルトストレイト,前面グリルにHロゴ、角張ったボディ形状が特徴,10.3
+car_029.jpg,Honda,Freed,front,no,yes,wrong,correct,wrong,ホンダ ステップワゴン,ホンダ フリード,ホンダ シビックハイブリッド,フロントグリルにHロゴがあり、ミニバン特有の形状とデザインが特徴的,10.6
+car_030.jpg,Honda,Vezel,front,no,yes,correct,correct,wrong,ホンダ HR-V,ホンダ ヴェゼル,トヨタ C-HR,フロントグリルの横格子デザインと流線型のサイドプロファイルが、2023年以降の日本仕様HR-Vの特徴と一致する。,11.5
+car_031.jpg,Honda,Step WGN,front,no,yes,correct,wrong,wrong,ホンダ ステップワゴン,ホンダ オデッセイ,トヨタ ノア/ヴォクシー,フロントグリルにホンダのロゴがあり、ミニバン特有の形状とデザインが特徴的,10.7
+car_032.jpg,Honda,Civic,rear,yes,yes,correct,wrong,wrong,ホンダ シビック,ホンダ シビックスポーツ,ホンダ シビックタイプR,トランクに「CIVIC」と記載され、ホンダのロゴが確認できるため,10.7
+car_033.jpg,Mazda,CX-5,front,no,yes,wrong,wrong,wrong,マツダ CX-50,マツダ CX-90,マツダ CX-70,フロントグリルのメッシュデザインとヘッドライト形状が、2023年発売のCX-50の特徴と一致する。,11.7
+car_034.jpg,Mazda,CX-5,front,no,yes,correct,wrong,wrong,マツダ CX-5,マツダ CX-30,マツダ CX-7,フロントグリルにマツダのロゴがあり、そのデザインと車体の形状がCX-5の特徴と一致する,11.4
+car_035.jpg,Mazda,Roadster (MX-5),front,no,yes,correct,correct,correct,マツダ MX-5 RF,マツダ MX-5,マツダ ロードスター,フロントグリル形状、ヘッドライトデザイン、ソフトトップの折りたたみ構造がMX-5 RFの特徴,11.6
+car_036.jpg,Mazda,Mazda3,rear,yes,yes,correct,wrong,wrong,マツダ 3,マツダ CX-30,マツダ 2,リアフェンダーに「MAZDA 3」のバッジがあり、マツダのロゴも確認できる。,13.1
+car_037.jpg,Subaru,Forester,front,no,yes,correct,wrong,wrong,SUBARU フォレスター,SUBARU レヴォーグ,SUBARU アウトバック,フロントグリルに星型ロゴがあり、SUVの形状とヘッドライトデザインがフォレスターの典型的な特徴,11.7
+car_038.jpg,Subaru,Levorg,front,no,yes,correct,correct,wrong,SUBARU レヴォーグSTI,SUBARU レヴォーグ,SUBARU WRX STI,フロントグリルに「STI」バッジ、ボンネットのエアインテーク、専用ホイールが特徴的,10.5
+car_039.jpg,Subaru,Impreza,rear,yes,yes,correct,wrong,wrong,Subaru Impreza,Subaru Levorg,Toyota Corolla Cross,リアフェンダーに「IMPREZA」のエンブレムがあり、テールライト形状やホイールデザインがインプレザの特徴と一致する,13.8
+car_040.jpg,Suzuki,Jimny,front,no,yes,correct,partial,wrong,スズキ ジムニー,スズキ ジムニーシエラ,スズキ アルトワークス,角張ったボディ形状、丸いヘッドライト、グリル中央のスズキロゴが特徴的,12.3
+car_041.jpg,Suzuki,Swift,front,no,yes,correct,wrong,wrong,スズキ スイフト,スズキ スイフトスポーツ,スズキ アルトスパーツァー,フロントグリルに「S」ロゴがあり、ヘッドライト形状やボディラインがスズキ・スイフトの特徴と一致する,12.9
+car_042.jpg,Suzuki,Hustler,front,no,yes,wrong,correct,wrong,スズキ ジムニー・ハイブリッド,スズキ ハスラー,,角張った箱型ボディ、丸いヘッドライト、グリル中央のスズキロゴが特徴的。,11.6
+car_043.jpg,Suzuki,Wagon R,front,no,yes,wrong,wrong,wrong,スズキ アルトワークス,スズキ アルトラパンダー,スズキ アルトスパーック,フロントグリルに「S」ロゴがあり、コンパクトカーの典型的なデザインであるため,11.2
+car_044.jpg,Daihatsu,Tanto,front,no,yes,wrong,correct,wrong,ダイハツ タフト,ダイハツ タントカスタム,ダイハツ アトレーワゴン,フロントグリルとヘッドライト形状がタフトの特徴,10.4
+car_045.jpg,Daihatsu,Move,front,no,yes,wrong,wrong,wrong,ダイハツ タフト,ダイハツ タント,スズキ スイフトスポーツ,フロントグリルにダイハツのロゴがあり、コンパクトカーの特徴的なデザイン,9.6
+car_046.jpg,Daihatsu,Copen,front,no,no,wrong,wrong,wrong,日産 ノート・ハッチバック,日産 キューブ,スズキ スイフト,フロントグリルとヘッドライト形状が日産のデザイン言語に一致,12.1
+car_047.jpg,Mitsubishi,Delica D:5,front,no,yes,correct,partial,partial,Mitsubishi Delica D:5,Mitsubishi Delica D:2,Mitsubishi Delica D:3,フロントグリルの縦格子デザインとヘッドライト形状が、三菱デリカD:5の特徴的なデザインである。,12.2
+car_048.jpg,Mitsubishi,Outlander,front,no,yes,wrong,wrong,wrong,三菱自動車 アウトランド,三菱自動車 e-アウトランド,三菱自動車 アウトランダークロス,フロントグリルに三菱のロゴがあり、車体形状やヘッドライトデザインが2024年モデルのアウトランドと一致する,12.1
+car_049.jpg,Volkswagen,Golf,front,no,yes,correct,correct,correct,Volkswagen Golf Alltrack,Volkswagen Golf Variant,Volkswagen Golf SportWagen,フロントグリルに「ALLTRACK」バッジがあり、ワゴン型のボディと高床下デザインが特徴的,11.4
+car_050.jpg,MINI,MINI Hatch,front,no,yes,correct,partial,partial,MINI Cooper,MINI Countryman,MINI Clubman,丸いヘッドライトとボンネットの形状がミニの特徴,11.3
