@@ -11,6 +11,8 @@
 
 ## 使い方
 
+    git clone https://github.com/SillyWumpus/car-model-demo.git
+    cd car-model-demo
     bash start.sh
 
 ブラウザで `http://127.0.0.1:8765/` が開きます。写真をドロップするか、クリックして選ぶか、貼り付けてください。
