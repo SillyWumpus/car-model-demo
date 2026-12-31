@@ -1,0 +1,51 @@
+﻿file,maker,model,view,name_badge_visible,maker_ok,top1,top2,top3,answer1,answer2,answer3,reason1,seconds
+car_001.jpg,Toyota,Prius,front,no,yes,correct,wrong,wrong,トヨタ プリウス,トヨタ クラウンスポーツ,トヨタ クラウンクロスオーバー,特徴的なヘッドライトと流麗なシルエットを持つ最新型プリウス,1.8
+car_002.jpg,Toyota,Prius,front,no,yes,correct,partial,wrong,トヨタ プリウス,トヨタ プリウスα,トヨタ カローラ,特徴的なヘッドライトと空力性能を意識したシルエット。,6.4
+car_003.jpg,Toyota,Aqua,front,no,yes,correct,wrong,wrong,トヨタ アクア,トヨタ プリウス,ホンダ フィット,特徴的なヘッドライトとコンパクトなハッチバック形状。,1.4
+car_004.jpg,Toyota,Aqua,front,no,yes,correct,wrong,wrong,トヨタ アクア,トヨタ ヤリス,トヨタ プリウス,特徴的なヘッドライトとコンパクトなボディ形状,2.2
+car_005.jpg,Toyota,Yaris Cross,front,no,yes,correct,partial,wrong,トヨタ ヤリスクロス,トヨタ ヤリス,トヨタ カローラクロス,特徴的なヘッドライトとコンパクトなSUVスタイル。,10.5
+car_006.jpg,Toyota,Corolla Touring,front,no,yes,correct,wrong,partial,トヨタ カローラツーリング,トヨタ カローラスポーツ,トヨタ カローラ,シャープなヘッドライトとステーションワゴン型のボディ形状,10.4
+car_007.jpg,Toyota,Alphard,front,no,yes,wrong,correct,wrong,トヨタ ヴェルファイア,トヨタ アルファード,日産 エルグランド,大型のフロントグリルと二段式のヘッドライト形状が特徴,4.2
+car_008.jpg,Toyota,Alphard,front,no,yes,wrong,correct,wrong,トヨタ ヴェルファイア,トヨタ アルファード,日産 エルグランド,大型のフロントグリルと専用ヘッドライトを持つ高級ミニバン,8.9
+car_009.jpg,Toyota,Sienta,front,yes,yes,correct,wrong,wrong,トヨタ シエンタ,ホンダ フリード,トヨタ ルーミー,コンパクトなボディと特徴的なサイドプロテクターを持つ,9.2
+car_010.jpg,Toyota,RAV4,front,no,yes,correct,wrong,wrong,トヨタ RAV4,トヨタ カローラクロス,トヨタ ハリアー,特徴的なフェンダーアーチと力強いSUVのシルエット。,5.1
+car_011.jpg,Toyota,Harrier,front,no,yes,correct,wrong,wrong,トヨタ ハリアー,トヨタ RAV4,レクサス NX,特徴的なフロントグリルやヘッドライト形状からハリアーと判断できる,9.0
+car_012.jpg,Toyota,Crown Crossover,front,no,yes,correct,wrong,partial,トヨタ クラウンクロスオーバー,トヨタ クラウンスポーツ,トヨタ クラウン,独自のクロスオーバーSUVスタイルと特徴的なフロントデザイン。,4.0
+car_013.jpg,Toyota,Land Cruiser Prado,rear,no,yes,correct,partial,wrong,トヨタ ランドクルーザープラド,トヨタ ランドクルーザー,三菱 パジェロ,背面スペアタイヤと特徴的なテールランプ形状から判定,3.1
+car_014.jpg,Toyota,GR86,front,no,yes,correct,wrong,partial,トヨタ GR86,スバル BRZ,トヨタ 86,フロントにGRエンブレムがあり、流麗なクーペボディ形状をしているため。,1.3
+car_015.jpg,Toyota,Raize,front,no,yes,correct,wrong,wrong,トヨタ ライズ,ダイハツ ロッキー,スバル ジャスティ,コンパクトなSUVスタイルと特徴的なフロントグリル形状から判断。,5.6
+car_016.jpg,Toyota,Roomy,rear,yes,yes,correct,wrong,wrong,トヨタ ルーミー,ダイハツ トール,スバル ジャスティ,コンパクトなトールワゴンで、トヨタのエンブレムがついているため。,1.4
+car_017.jpg,Lexus,RX,rear,yes,yes,correct,wrong,wrong,レクサス RX,レクサス NX,レクサス LX,リアゲートのLEXUSエンブレムとRX350hの表記から特定できる,9.8
+car_018.jpg,Lexus,NX,side,no,yes,correct,wrong,wrong,レクサス NX,レクサス RX,レクサス UX,特徴的なスピンドルグリルとシャープなSUVのサイドビュー,11.6
+car_019.jpg,Nissan,Note,front,no,yes,correct,partial,wrong,日産 ノート,日産 ノートオーラ,日産 キックス,特徴的なフロントグリルとコンパクトなハッチバックスタイルから判定。,2.3
+car_020.jpg,Nissan,Note,front,no,yes,correct,wrong,wrong,日産 ノート,日産 マーチ,ホンダ フィット,Vモーショングリルや特徴的なヘッドライトを持つコンパクトカー,1.4
+car_021.jpg,Nissan,Serena,front,no,yes,correct,wrong,wrong,日産 セレナ,ホンダ ステップワゴン,トヨタ ノア,特徴的なVモーショングリルとヘッドライト形状,1.2
+car_022.jpg,Nissan,Leaf,rear,yes,yes,correct,wrong,wrong,日産 リーフ,日産 ノート,日産 キックス,エンブレムやLEAFの文字、特徴的なテールランプ形状からリーフと判別できる。,3.7
+car_023.jpg,Nissan,X-Trail,front,no,yes,correct,wrong,wrong,日産 エクストレイル,三菱 アウトランダー,スバル フォレスター,Vモーショングリルと特徴的なサイドウィンドウの形状から,3.1
+car_024.jpg,Nissan,Sakura,front,no,yes,correct,wrong,wrong,日産 サクラ,日産 デイズ,三菱 eKクロス,特徴的なEVのフロントマスクとコンパクトな軽自動車ボディ。,5.4
+car_025.jpg,Nissan,Skyline,front,no,yes,correct,wrong,wrong,日産 スカイライン,日産 フーガ,トヨタ クラウン,フロントのインフィニティエンブレムと流麗なセダンボディから,6.1
+car_026.jpg,Nissan,Fairlady Z,front,no,yes,correct,wrong,wrong,日産 フェアレディZ,トヨタ スープラ,マツダ ロードスター,流麗なクーペスタイルと特徴的なヘッドライト形状,2.3
+car_027.jpg,Honda,Fit,front,no,yes,correct,wrong,wrong,ホンダ フィット,トヨタ アクア,日産 ノート,丸みのあるヘッドライトと特徴的なピラー形状から判断。,1.4
+car_028.jpg,Honda,N-BOX,front,no,yes,correct,wrong,wrong,ホンダ N-BOX,スズキ スペーシア,ダイハツ タント,特徴的なフロントグリルとHエンブレム、箱型ボディから,8.8
+car_029.jpg,Honda,Freed,front,no,yes,correct,wrong,wrong,ホンダ フリード,トヨタ シエンタ,日産 セレナ,特徴的なサイドウィンドウの形状とコンパクトなミニバンボディから判断。,5.4
+car_030.jpg,Honda,Vezel,front,no,yes,correct,wrong,wrong,ホンダ ヴェゼル,ホンダ ZR-V,マツダ CX-30,クーペ風SUVの流麗なスタイリングと特徴的なフロントグリルからヴェゼルと判断。,5.4
+car_031.jpg,Honda,Step WGN,front,no,yes,correct,wrong,wrong,ホンダ ステップワゴン,トヨタ ノア,トヨタ ヴォクシー,特徴的なフロントグリルや大型ミニバンのプロポーションから,1.6
+car_032.jpg,Honda,Civic,rear,yes,yes,correct,wrong,wrong,ホンダ シビック,ホンダ アコード,マツダ MAZDA3,リアにCIVICのエンブレムとホンダのマークがあるため。,9.8
+car_033.jpg,Mazda,CX-5,front,no,yes,correct,wrong,wrong,マツダ CX-5,マツダ CX-30,マツダ CX-60,マツダのシグネチャーウィングやフロントグリル形状、SUVらしいプロポーションからCX-5と判断,3.8
+car_034.jpg,Mazda,CX-5,front,no,yes,correct,wrong,wrong,マツダ CX-5,マツダ CX-8,マツダ CX-30,マツダのシグネチャーウィングとSUV特有の力強いボディ形状,1.8
+car_035.jpg,Mazda,Roadster (MX-5),front,no,yes,correct,wrong,wrong,マツダ ロードスター,ホンダ S660,ダイハツ コペン,コンパクトなオープンスポーツカーのボディ形状とマツダのエンブレムから判断。,8.1
+car_036.jpg,Mazda,Mazda3,rear,yes,yes,correct,wrong,correct,マツダ MAZDA3,マツダ CX-30,マツダ アクセラ,特徴的な丸型テールランプとハッチバックのデザイン。,1.7
+car_037.jpg,Subaru,Forester,front,no,yes,correct,wrong,wrong,スバル フォレスター,スバル レガシィアウトバック,スバル XV,アイサイト搭載のSUVで、スバルのエンブレムがある。,1.3
+car_038.jpg,Subaru,Levorg,front,no,yes,correct,partial,wrong,スバル レヴォーグ,スバル レヴォーグレイバック,スバル インプレッサ,ボンネットのエアスクープとステーションワゴン形状が特徴的。,1.9
+car_039.jpg,Subaru,Impreza,rear,yes,yes,correct,wrong,wrong,スバル インプレッサ,スバル クロストレック,スバル レヴォーグ,特徴的なテールランプやスバルのエンブレムからインプレッサと判断。,3.4
+car_040.jpg,Suzuki,Jimny,front,no,yes,correct,partial,wrong,スズキ ジムニー,スズキ ジムニーシエラ,スズキ ハスラー,四角いボディに丸目ヘッドライト、特徴的なフェンダー形状からジムニーと判断。,5.4
+car_041.jpg,Suzuki,Swift,front,no,yes,correct,wrong,wrong,スズキ スイフト,スズキ ソリオ,マツダ MAZDA2,特徴的なグリルとコンパクトなハッチバックのボディ形状。,2.0
+car_042.jpg,Suzuki,Hustler,front,no,yes,correct,wrong,wrong,スズキ ハスラー,ダイハツ タフト,スズキ クロスビー,丸目ヘッドライトとSUV風の箱型デザインが特徴,1.2
+car_043.jpg,Suzuki,Wagon R,front,no,yes,correct,partial,wrong,スズキ ワゴンR,スズキ ワゴンRスマイル,ダイハツ ムーヴ,特徴的なヘッドライトとスクエアなボディ形状を持つ軽自動車,3.8
+car_044.jpg,Daihatsu,Tanto,front,no,yes,correct,wrong,wrong,ダイハツ タント,ホンダ N-BOX,スズキ スペーシア,特徴的なフロントグリルとピラーレスの大きな開口部を持つ軽スーパーハイトワゴン,7.9
+car_045.jpg,Daihatsu,Move,front,no,yes,correct,wrong,wrong,ダイハツ ムーヴ,スズキ ワゴンR,ダイハツ タント,ダイハツのエンブレムと特徴的な軽トールワゴンのスタイリングからムーヴと判断,9.2
+car_046.jpg,Daihatsu,Copen,front,no,yes,correct,wrong,wrong,ダイハツ コペン,ホンダ S660,マツダ ロードスター,特徴的なヘッドライトと小型のオープンボディ,4.4
+car_047.jpg,Mitsubishi,Delica D:5,front,no,yes,correct,wrong,wrong,三菱 デリカD:5,トヨタ ヴォクシー,日産 セレナ,特徴的なフロントグリルとスクエアなミニバンボディ,4.0
+car_048.jpg,Mitsubishi,Outlander,front,no,yes,correct,wrong,wrong,三菱 アウトランダー,三菱 エクリプスクロス,スバル フォレスター,特徴的なフロントデザインとSUVのボディ形状から。,1.3
+car_049.jpg,Volkswagen,Golf,front,no,yes,correct,wrong,wrong,フォルクスワーゲン ゴルフ,スバル レヴォーグ,アウディ A4,ゴルフベースのワゴン形状と樹脂製フェンダーモールがあるため。,1.5
+car_050.jpg,MINI,MINI Hatch,front,no,yes,correct,partial,partial,MINI MINI,MINI MINIクロスオーバー,MINI MINIクラブマン,丸型ヘッドライトや特徴的なグリル形状を持つため,1.8
