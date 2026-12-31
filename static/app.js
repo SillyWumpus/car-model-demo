@@ -2,10 +2,26 @@
 const $ = (id) => document.getElementById(id);
 const MAX_SIDE = 1280; // 精度評価に使った画像と同じ大きさにそろえる
 let running = null;
+const PRIVACY = {
+  local: "画像はこのMacの中だけで処理し、外部には送りません。",
+  gemini: "画像をGoogleのGemini APIへ送信します。無料枠では、送った画像と回答がGoogleの製品の改善に使われ、人が確認することもあります。",
+};
+const backend = () => document.querySelector("[name=backend]:checked").value;
+
+function backendChanged() {
+  const b = backend();
+  $("privacy").textContent = PRIVACY[b];
+  $("privacy").classList.toggle("cloud", b !== "local");
+  $("status").textContent = "モデルを確認しています";
+  $("status").classList.remove("bad");
+  checkStatus();
+}
 
 async function checkStatus() {
+  const b = backend();
   try {
-    const s = await (await fetch("/api/status")).json();
+    const s = await (await fetch(`/api/status?backend=${b}`)).json();
+    if (b !== backend()) return; // 確認中に切り替えられた
     $("status").textContent = s.ok ? `モデル: ${s.model}` : s.error;
     $("status").classList.toggle("bad", !s.ok);
   } catch {
@@ -82,6 +98,7 @@ async function identify(blob) {
   $("drop").classList.add("filled");
   $("cancel").hidden = false;
 
+  const where = backend(); // 途中で切り替えても、この画像の送り先は変えない
   const start = performance.now();
   const tick = () => mine() && say(`識別しています(${Math.floor((performance.now() - start) / 1000)}秒)`);
   tick();
@@ -90,7 +107,7 @@ async function identify(blob) {
   try {
     let res;
     for (let i = 0; ; i++) {
-      res = await fetch("/api/identify", { method: "POST", body: small, signal: job.signal });
+      res = await fetch(`/api/identify?backend=${where}`, { method: "POST", body: small, signal: job.signal });
       if (res.status !== 409 || i >= 60) break; // 直前に中止した処理が片付くのを待つ
       await new Promise((r) => setTimeout(r, 500));
     }
@@ -112,7 +129,7 @@ async function identify(blob) {
       }
     }
     if (!end) throw new Error("通信が途中で切れました。もう一度試してください。");
-    if (mine()) say(`${end.seconds}秒で識別しました`);
+    if (mine()) say(`${where === "local" ? "ローカル" : "Gemini"}で識別しました(${end.seconds}秒)`);
   } catch (e) {
     if (mine()) {
       if (job.signal.aborted) say("中止しました");
@@ -151,5 +168,12 @@ addEventListener("paste", (e) => {
   const f = [...e.clipboardData.files].find((x) => x.type.startsWith("image/"));
   if (f) identify(f);
 });
-checkStatus();
+for (const r of document.querySelectorAll("[name=backend]")) r.addEventListener("change", backendChanged);
+(async () => {
+  try {
+    const { backend: b } = await (await fetch("/api/config")).json();
+    document.querySelector(`[name=backend][value="${b}"]`).checked = true;
+  } catch { /* 状態の表示で知らせる */ }
+  backendChanged();
+})();
 setInterval(() => running || checkStatus(), 15000);

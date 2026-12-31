@@ -1,4 +1,4 @@
-"""Ollama上のVLMに車の画像を渡し、車種の候補を受け取る。アプリと評価で共通に使う。"""
+"""モデルへの指示、答えの読み取り、Ollama上のVLMとの通信。アプリと評価で共通に使う。"""
 import base64
 import json
 import re
@@ -43,6 +43,10 @@ def key(s):
 def names_text():
     lines = [x.strip() for x in (HERE / "names_ja.txt").read_text(encoding="utf-8").splitlines()]
     return "\n".join(x for x in lines if x and not x.startswith("#"))
+
+
+def system_text():
+    return SYSTEM.replace("{names}", names_text())
 
 
 def known_names():
@@ -91,7 +95,7 @@ def _messages(image=None):
     if image is not None:
         user["images"] = [base64.b64encode(image).decode()]
     # 長い車名一覧は毎回同じなので、画像より前に置いて2枚目以降の読み込みを省けるようにする
-    return [{"role": "system", "content": SYSTEM.replace("{names}", names_text())}, user]
+    return [{"role": "system", "content": system_text()}, user]
 
 
 def stream(image, model=DEFAULT_MODEL, host=DEFAULT_HOST):

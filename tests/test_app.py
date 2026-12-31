@@ -1,17 +1,21 @@
-"""偽のOllamaを使い、アプリの通信と答えの読み取りを確かめる。"""
+"""偽のOllamaと偽のGeminiを使い、アプリの通信と答えの読み取りを確かめる。"""
 import csv
 import http.client
 import json
+import os
 import sys
+import tempfile
 import threading
 import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "evaluation")]
 import app  # noqa: E402
 import evaluate  # noqa: E402
+import gemini  # noqa: E402
 import vlm  # noqa: E402
 
 JPEG = b"\xff\xd8\xff" + b"0" * 100
@@ -53,13 +57,56 @@ class FakeOllama(BaseHTTPRequestHandler):
             self.wfile.write(b'{"done":true,"eval_count":9}\n')
 
 
+class FakeGemini(BaseHTTPRequestHandler):
+    mode, requests, gets = "ok", [], []
+
+    def log_message(self, *a):
+        pass
+
+    def fail(self, code, msg):
+        self.send_response(code)
+        self.end_headers()
+        self.wfile.write(json.dumps({"error": {"code": code, "message": msg}}).encode())
+
+    def do_GET(self):
+        self.gets.append(self.path)
+        if self.mode == "badkey":
+            return self.fail(400, "API key not valid. Please pass a valid API key.")
+        self.send_response(200)
+        self.end_headers()
+        self.wfile.write(b"{}")
+
+    def do_POST(self):
+        body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        self.requests.append((self.path, {k.lower(): v for k, v in self.headers.items()}, body))
+        codes = {"badkey": (400, "API key not valid. Please pass a valid API key."), "quota": (429, "x"),
+                 "missing": (404, "x"), "busy": (503, "x")}
+        if self.mode in codes or (self.mode == "busy_once" and len(self.requests) == 1):
+            return self.fail(*codes.get(self.mode, (503, "x")))
+        self.send_response(200)
+        self.end_headers()
+
+        def event(d):
+            self.wfile.write(b"data: " + json.dumps(d).encode() + b"\r\n\r\n")
+        if self.mode == "busy_event" and len(self.requests) == 1:  # 200のあと、本文でエラーが届く場合
+            return event({"error": {"code": 503, "message": "high demand"}})
+        if self.mode == "blocked":
+            return event({"promptFeedback": {"blockReason": "SAFETY"}})
+        event({"candidates": [{"content": {"parts": [{"text": '{"model":"考え中"}', "thought": True}]}}]})
+        for i in range(0, len(ANSWER), 40):
+            event({"candidates": [{"content": {"parts": [{"text": ANSWER[i:i + 40]}]}}]})
+        if self.mode != "cut":
+            event({"candidates": [{"content": {"parts": [{"text": ""}]}, "finishReason": "STOP"}],
+                   "usageMetadata": {"promptTokenCount": 5, "candidatesTokenCount": 7, "thoughtsTokenCount": 2}})
+
+
 def serve(handler):
     s = ThreadingHTTPServer(("127.0.0.1", 0), handler)
     threading.Thread(target=s.serve_forever, daemon=True).start()
     return s
 
 
-class AppTest(unittest.TestCase):
+class ServerCase(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.ollama, cls.server = serve(FakeOllama), serve(app.Handler)
@@ -90,6 +137,8 @@ class AppTest(unittest.TestCase):
         self.assertEqual(status, 200)
         return [d for d in map(json.loads, data.splitlines()) if d["type"] != "progress"]
 
+
+class AppTest(ServerCase):
     def test_candidates_arrive_in_order_and_unknown_name_is_flagged(self):
         d = self.identify()
         self.assertEqual([x["type"] for x in d], ["candidate"] * 3 + ["done"])
@@ -121,6 +170,90 @@ class AppTest(unittest.TestCase):
         for p in ("/", "/app.js", "/style.css", "/samples/car_004.jpg"):
             self.assertEqual(self.call("GET", p)[0], 200, p)
         self.assertTrue(json.loads(self.call("GET", "/api/status")[1])["ok"])
+
+
+class GeminiTest(ServerCase):
+    """クラウドを選んだときの動きを見る"""
+    KEY = "test-key-123"
+
+    @classmethod
+    def setUpClass(cls):
+        super().setUpClass()
+        cls.gemini = serve(FakeGemini)
+        app.Handler.gemini_host = f"http://127.0.0.1:{cls.gemini.server_address[1]}"
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.gemini.shutdown()
+        cls.gemini.server_close()
+        super().tearDownClass()
+
+    def setUp(self):
+        super().setUp()
+        FakeGemini.mode = "ok"
+        FakeGemini.requests.clear()
+        FakeGemini.gets.clear()
+        app.Handler.gemini_ok = False
+        for p in (mock.patch.dict(os.environ, {gemini.KEY_NAME: self.KEY}), mock.patch.object(gemini, "RETRY_WAIT", (0, 0))):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def cloud(self):
+        status, data = self.call("POST", "/api/identify?backend=gemini", JPEG)
+        self.assertEqual(status, 200)
+        self.assertNotIn(self.KEY.encode(), data)
+        return [d for d in map(json.loads, data.splitlines()) if d["type"] != "progress"]
+
+    def test_cloud_candidates(self):
+        d = self.cloud()
+        self.assertEqual([x["type"] for x in d], ["candidate"] * 3 + ["done"])
+        self.assertEqual([x["model"] for x in d[:3]], ["サクラ", "奇跡のSUV", "デイズ"])
+        path, headers, body = FakeGemini.requests[0]
+        self.assertNotIn(self.KEY, path)
+        self.assertEqual(headers["x-goog-api-key"], self.KEY)
+        self.assertIs(body["store"], False)
+        self.assertEqual(FakeOllama.requests, [])
+
+    def test_local_never_reaches_gemini(self):
+        self.identify()
+        self.call("GET", "/api/status")
+        self.assertEqual((FakeGemini.requests, FakeGemini.gets), ([], []))
+
+    def test_unknown_backend_is_rejected(self):
+        self.assertEqual(self.call("POST", "/api/identify?backend=other", JPEG)[0], 400)
+
+    def test_cloud_errors_are_explained_and_never_fall_back(self):
+        for mode, word in (("badkey", "APIキーが使えません"), ("quota", "利用上限"), ("missing", "見つかりません"),
+                           ("busy", "混み合って"), ("blocked", "断りました"), ("cut", "途中で切れ")):
+            with self.subTest(mode):
+                FakeGemini.mode = mode
+                d = self.cloud()[-1]
+                self.assertEqual(d["type"], "error")
+                self.assertIn(word, d["error"])
+        self.assertEqual(FakeOllama.requests, [])
+
+    def test_retries_when_busy(self):
+        for mode in ("busy_once", "busy_event"):
+            with self.subTest(mode):
+                FakeGemini.mode = mode
+                FakeGemini.requests.clear()
+                self.assertEqual([x["type"] for x in self.cloud()], ["candidate"] * 3 + ["done"])
+                self.assertEqual(len(FakeGemini.requests), 2)
+
+    def test_status_and_key(self):
+        status = lambda: json.loads(self.call("GET", "/api/status?backend=gemini")[1])
+        FakeGemini.mode = "badkey"
+        self.assertIn("APIキーが使えません", status()["error"])
+        FakeGemini.mode = "ok"
+        self.assertTrue(status()["ok"])
+        status()
+        self.assertEqual(len(FakeGemini.gets), 2)  # 成功したら問い合わせを繰り返さない
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(gemini, "KEY_FILE", Path(d) / ".env"):
+            with mock.patch.dict(os.environ, {gemini.KEY_NAME: ""}):
+                self.assertIn("APIキーがありません", status()["error"])
+                self.assertIn("APIキーがありません", self.cloud()[-1]["error"])
+                gemini.KEY_FILE.write_text(f'# メモ\nexport {gemini.KEY_NAME}="abc"\n', encoding="utf-8")
+                self.assertEqual(gemini.api_key(), "abc")
 
 
 class JudgeTest(unittest.TestCase):

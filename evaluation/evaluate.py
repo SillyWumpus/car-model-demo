@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """アプリと同じ設定で、50枚の画像に対する車種識別の精度を測る。
-使い方: python3 evaluation/evaluate.py [--model モデル名] [--limit 3]
+使い方: python3 evaluation/evaluate.py [--backend gemini] [--model モデル名] [--limit 3]
+--backend gemini では、画像をGemini APIへ送る(APIキーが必要。料金がかかることがある)。
 """
 import argparse
 import csv
@@ -12,6 +13,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
+import gemini  # noqa: E402
 import vlm  # noqa: E402
 from vlm import key, parse, tokens  # noqa: E402
 
@@ -61,11 +63,15 @@ def summarize(rows):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default=vlm.DEFAULT_MODEL)
+    ap.add_argument("--backend", choices=("local", "gemini"), default="local")
+    ap.add_argument("--model", help="省略するとアプリと同じモデル")
     ap.add_argument("--limit", type=int, default=0, help="先頭から何枚だけ試すか(0は全部)")
-    ap.add_argument("--host", default=vlm.DEFAULT_HOST)
+    ap.add_argument("--host")
+    ap.add_argument("--wait", type=float, default=0, help="1枚ごとに空ける秒数(Geminiの1分あたりの上限を避ける)")
     ap.add_argument("--rescore", metavar="JSONL", help="保存済みの答えを採点し直す(モデルは動かさない)")
     a = ap.parse_args()
+    vlm_side = gemini if a.backend == "gemini" else vlm
+    a.model, a.host = a.model or vlm_side.DEFAULT_MODEL, a.host or vlm_side.DEFAULT_HOST
     labels = list(csv.DictReader(open(HERE / "labels.csv", encoding="utf-8-sig")))
     if a.limit:
         labels = labels[:a.limit]
@@ -88,9 +94,10 @@ def main():
         if d is None and a.rescore:
             sys.exit(f"{lab['file']} の答えがありません")
         if d is None:
+            time.sleep(a.wait)
             t0, first, text, stats = time.time(), None, "", {}
             try:
-                for piece in vlm.stream((HERE / "images" / lab["file"]).read_bytes(), a.model, a.host):
+                for piece in vlm_side.stream((HERE / "images" / lab["file"]).read_bytes(), a.model, a.host):
                     if isinstance(piece, dict):
                         stats = piece
                     else:
@@ -102,7 +109,7 @@ def main():
             load = stats.get("load_duration", 0) / 1e9
             d = {"file": lab["file"], "seconds": round(time.time() - t0 - load, 1),
                  "first_seconds": round(first - load, 1) if first else None, "load_seconds": round(load, 1),
-                 "output_tokens": stats.get("eval_count"), "text": text}
+                 "input_tokens": stats.get("prompt_eval_count"), "output_tokens": stats.get("eval_count"), "text": text}
             done[lab["file"]] = d
             with raw_path.open("a", encoding="utf-8") as f:
                 f.write(json.dumps(d, ensure_ascii=False) + "\n")

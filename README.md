@@ -1,13 +1,19 @@
 # 車種識別
 
-車の写真から、メーカーと車種名の候補を3つ挙げるアプリです。画像認識には、Mac上のOllamaで動くVLM(Qwen3.8 27B)を使います。画像を外部に送りません。
+車の写真から、メーカーと車種名の候補を3つ挙げるアプリです。画像認識を行う場所は、画面の上部で選べます。
+
+| 選択肢 | 使うモデル | 画像の扱い |
+|---|---|---|
+| ローカル(最初の設定) | Mac上のOllamaで動くQwen3.8 27B | 外部に送りません |
+| クラウド | GoogleのGemini API(Gemini 3.5 Flash-Lite) | Googleに送ります |
+
+クラウドを選んで写真を入れたときだけ、画像を送ります。ローカルで失敗しても、自動でクラウドに切り替わることはありません。
 
 ## 必要なもの
 
-- Mac(メモリ32GBで精度を測定)
-- [Ollama](https://ollama.com/download)
 - Python 3.9以降(追加のパッケージは不要)
-- モデル用の空き容量 約19GB
+- ローカルを使う場合: Mac(メモリ32GBで精度を測定)、[Ollama](https://ollama.com/download)、モデル用の空き容量 約19GB
+- クラウドを使う場合: インターネット接続と、GeminiのAPIキー
 
 ## 使い方
 
@@ -18,6 +24,21 @@
 ブラウザで `http://127.0.0.1:8765/` が開きます。写真をドロップするか、クリックして選ぶか、貼り付けてください。
 
 軽量なモデルを使う場合は `bash start.sh qwen3.5:9b-mlx` とします。速くなりますが、精度は下がります。
+
+### クラウド(Gemini)を使う
+
+1. [Google AI Studio](https://aistudio.google.com/apikey)でAPIキーを作ります。
+2. このフォルダに `.env` という名前のファイルを作り、次の1行を書きます。環境変数 `GEMINI_API_KEY` でも設定できます。
+
+        GEMINI_API_KEY=作ったキー
+
+3. `bash start.sh` で起動し、画面の上部で「クラウド(Gemini)」を選びます。Ollamaを入れずにクラウドだけを使う場合は `bash start.sh gemini` とします。
+
+`.env` はGitの管理から外してあります。キーをコードに書いたり、公開したりしないでください。
+
+別のモデルは `bash start.sh gemini gemini-3.8-flash` のように指定します。モデル名は[公式の一覧](https://ai.google.dev/gemini-api/docs/models)、料金は[公式の料金表](https://ai.google.dev/gemini-api/docs/pricing)で確かめてください。
+
+無料枠では、送った画像と回答がGoogleの製品の改善に使われ、人が確認することもあります([利用規約](https://ai.google.dev/gemini-api/terms))。人の顔やナンバープレートなどが写った写真は送らないでください。
 
 ## 精度
 
@@ -57,7 +78,8 @@
 | ファイル | 役割 |
 |---|---|
 | `app.py` | ローカルのWebサーバー |
-| `vlm.py` | モデルへの指示と、答えの読み取り |
+| `vlm.py` | モデルへの指示、答えの読み取り、Ollamaとの通信 |
+| `gemini.py` | Gemini APIとの通信 |
 | `static/` | ブラウザの画面 |
 | `names_ja.txt` | 車名の一覧。追記できます |
 | `evaluation/` | 評価用の画像、正解、採点スクリプト、結果 |

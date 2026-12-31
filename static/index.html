@@ -10,7 +10,12 @@
 <body>
 <header>
   <h1>車種識別</h1>
-  <p id="status" role="status">Ollamaを確認しています</p>
+  <fieldset class="backend">
+    <legend>画像を認識する場所</legend>
+    <label><input type="radio" name="backend" value="local" checked><span>ローカル</span></label>
+    <label><input type="radio" name="backend" value="gemini"><span>クラウド(Gemini)</span></label>
+  </fieldset>
+  <p id="status" role="status">モデルを確認しています</p>
 </header>
 <main>
   <section class="photo" aria-label="画像">
@@ -36,7 +41,7 @@
     <p id="note" hidden>候補と説明はAIの推定で、間違うことがあります。</p>
   </section>
 </main>
-<footer>画像はこのMacの中だけで処理し、外部には送りません。</footer>
+<footer id="privacy">画像はこのMacの中だけで処理し、外部には送りません。</footer>
 <script src="app.js"></script>
 </body>
 </html>
