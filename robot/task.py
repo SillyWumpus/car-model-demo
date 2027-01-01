@@ -12,10 +12,17 @@ VIEW_Z = 0.285          # 写真を撮るときの手先の高さ[m]
 CONFIDENT = 0.6         # まとまりがこれ未満なら、近づいて撮り直す
 
 
+def zoom(img, keep=0.7):
+    """2回目に聞くときに使う、写真の中央の拡大"""
+    h, w = img.shape[:2]
+    y, x = round(h * (1 - keep) / 2), round(w * (1 - keep) / 2)
+    return img[y:h - y, x:w - x].copy()
+
+
 class Sorter:
     def __init__(self, arm, ask, decide, slot_error=None, log=print):
         self.arm, self.ask, self.decide, self.log = arm, ask, decide, log
-        self.wrist = vision.Camera(arm.m, arm.d, "wrist")
+        self.wrist = vision.Camera(arm.m, arm.d, "wrist", 1600, 1200)
         self.overhead = vision.Camera(arm.m, arm.d, "overhead", 1600, 1200)
         self.slot_error = slot_error if slot_error is not None else np.zeros((4, 2, 2))
         self.used = [0] * len(scene.ZONES)
@@ -56,8 +63,8 @@ class Sorter:
             b, img = self.look(box, z)
             if b is None:
                 continue
-            box, self.shot, self.answer = b, img, None
-            answers.append(self.ask(img))
+            box, self.shot, self.answer = b, img if not answers else zoom(img), None
+            answers.append(self.ask(self.shot))
             self.answer = answers[-1]
             zone, conf = self.decide(answers)
             self.log(f"  識別 {[c['maker'] + ' ' + c['model'] for c in answers[-1]['candidates']]}"
@@ -202,6 +209,11 @@ class Sorter:
                 box, _ = self.look(box)
             rec["zone"] = self.zone = zone
             self.stats.append(rec)
+            if rec.get("conf", 1.0) < CONFIDENT:
+                self.log("  撮り直しても候補が割れたままなので、置かずに人の確認を待つ")
+                self.state, self.zone = "迷ったので、人の確認を待つ", None
+                skip.append(box[:2])
+                continue
             if zone is None or self.used[scene.ZONES.index(zone)] >= len(scene.SLOT_X):
                 self.log(f"  {zone}の枠に空きがないか、識別できないため、残す")
                 skip.append(box[:2])

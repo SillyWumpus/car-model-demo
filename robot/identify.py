@@ -12,7 +12,7 @@ import gemini  # noqa: E402
 import vlm  # noqa: E402
 
 ALIASES = {"トヨタ": ["toyota", "トヨタ自動車"], "ホンダ": ["honda", "本田", "本田技研工業"],
-           "日産": ["nissan", "ニッサン", "日産自動車"]}
+           "日産": ["nissan", "ニッサン", "日産自動車", "インフィニティ", "infiniti"]}
 
 
 def zone_of(maker):

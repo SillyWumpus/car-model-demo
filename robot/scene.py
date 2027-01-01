@@ -98,7 +98,7 @@ def build(boxes):
     hand.add_site(name="ft", pos=[0, 0, 0], size=[0.004] * 3, rgba=[0, 0, 0, 0])
     spec.add_sensor(name="ft_force", type=mujoco.mjtSensor.mjSENS_FORCE, objtype=mujoco.mjtObj.mjOBJ_SITE, objname="ft")
     # 手首カメラ。手のひらの横に付け、指先の方向を見る
-    hand.add_camera(name="wrist", pos=[0.07, 0, 0.02], xyaxes=[0, 1, 0, 1, 0, 0], fovy=50)
+    hand.add_camera(name="wrist", pos=[0.07, 0, 0.02], xyaxes=[0, 1, 0, 1, 0, 0], fovy=30)
     for side in ("left_finger", "right_finger"):
         for g in spec.body(side).geoms:
             if g.contype:
@@ -136,7 +136,7 @@ def build(boxes):
         im = _photo(b.photo)
         t = spec.add_texture(name=b.name, type=mujoco.mjtTexture.mjTEXTURE_2D, width=im.shape[1], height=im.shape[0], nchannel=3)
         t.data = im.tobytes()
-        m = spec.add_material(name=b.name, specular=0, shininess=0, emission=0.25)
+        m = spec.add_material(name=b.name, specular=0, shininess=0, emission=0.08, rgba=[0.6, 0.6, 0.6, 1])
         m.textures[mujoco.mjtTextureRole.mjTEXROLE_RGB] = b.name
         # 写真の上が、箱の向き(yaw)0のときにアームから見て奥(+x)ではなく左右に正しく見えるよう、長辺をx軸に合わせる
         body = w.add_body(name=b.name, pos=[*b.pos, half[2]], quat=[np.cos(b.yaw / 2), 0, 0, np.sin(b.yaw / 2)])
