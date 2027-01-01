@@ -199,7 +199,7 @@ class Sorter:
                 break
             box = min(boxes, key=lambda b: np.hypot(*(b[:2] - self.arm.pos[:2])))
             self.log(f"[{n + 1}] 残り{len(boxes)}箱。({box[0]:.3f}, {box[1]:.3f}) 向き{np.degrees(box[3]):.0f}°")
-            self.zone, self.target = None, box
+            self.zone, self.target, self.shot, self.answer = None, box, None, None
             rec = {"start": self.arm.t, "seen": box.tolist()}
             zone = next((z for p, z in known if np.hypot(*(box[:2] - p)) < 0.03), None)
             if zone is None:
@@ -212,10 +212,13 @@ class Sorter:
             if rec.get("conf", 1.0) < CONFIDENT:
                 self.log("  撮り直しても候補が割れたままなので、置かずに人の確認を待つ")
                 self.state, self.zone = "迷ったので、人の確認を待つ", None
+                self.arm.hold(2.0)
                 skip.append(box[:2])
                 continue
             if zone is None or self.used[scene.ZONES.index(zone)] >= len(scene.SLOT_X):
                 self.log(f"  {zone}の枠に空きがないか、識別できないため、残す")
+                self.state, self.zone = f"{zone}の枠が満杯なので、残す" if zone else "識別できないので、残す", None
+                self.arm.hold(2.0)
                 skip.append(box[:2])
                 continue
             if before_grasp:

@@ -3,7 +3,12 @@ import sys
 import unittest
 from pathlib import Path
 
-import numpy as np
+try:
+    import cv2  # noqa: F401
+    import mujoco  # noqa: F401
+    import numpy as np
+except ImportError:
+    raise unittest.SkipTest("ロボット用のパッケージ(robot/requirements.txt)がありません")
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "robot"))

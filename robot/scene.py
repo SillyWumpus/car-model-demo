@@ -99,6 +99,12 @@ def build(boxes):
     spec.add_sensor(name="ft_force", type=mujoco.mjtSensor.mjSENS_FORCE, objtype=mujoco.mjtObj.mjOBJ_SITE, objname="ft")
     # 手首カメラ。手のひらの横に付け、指先の方向を見る
     hand.add_camera(name="wrist", pos=[0.07, 0, 0.02], xyaxes=[0, 1, 0, 1, 0, 0], fovy=30)
+    # 動画用に、指先を横から見るカメラ。制御には使わない
+    eye, at = np.array([0.24, 0.13, 0.03]), np.array([0, 0, 0.115])
+    back = (eye - at) / np.linalg.norm(eye - at)
+    right = np.cross([0, 0, -1], back)
+    right /= np.linalg.norm(right)
+    hand.add_camera(name="close", pos=eye, xyaxes=[*right, *np.cross(back, right)], fovy=44)
     for side in ("left_finger", "right_finger"):
         for g in spec.body(side).geoms:
             if g.contype:

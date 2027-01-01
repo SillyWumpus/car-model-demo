@@ -8,7 +8,7 @@ Python 3.12で確かめました。VLMの準備は、[上のREADME](../README.md
 
     python3.12 -m venv .venv
     .venv/bin/pip install -r robot/requirements.txt
-    .venv/bin/python robot/run.py --seed 3 --video out/demo.mp4
+    .venv/bin/python robot/run.py --seed 3 --nudge 3 --video out/demo.mp4
 
 `--backend gemini` でGemini APIを使います。このときは、箱の写真をGoogleに送ります。`--backend truth` はVLMを使わず正解を渡す、動作だけの試験用です。動画の保存には `ffmpeg` が必要です。
 
@@ -41,6 +41,7 @@ Python 3.12で確かめました。VLMの準備は、[上のREADME](../README.md
 | 撮り直しと保留も含めた判断 | 48枚を置くと決め、うち45枚が正しい。2枚は保留 |
 
 - 撮り直しは、この50枚では役に立ちませんでした。候補が割れた3枚は、どれも最初の第1候補が正しく、撮り直したあとに1枚が誤り、2枚が保留になりました。
+- 置き場はメーカーだけで決めるので、車種名は間違っていることがあります(通しの録画では、ハスラーをジムニーと答えました)。
 - 残りの間違い2枚(インプレッサ、コペン)は、候補のメーカーがほぼそろっていたため、迷いとして検出できませんでした。
 - 並べ方、重さ、摩擦は上に書いた範囲だけで試しています。写真についての注意は[上のREADME](../README.md#注意)と同じです。
 

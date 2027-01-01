@@ -23,6 +23,7 @@ class Recorder:
     def __init__(self, model, data, arm, path, fps=30, camera="main"):
         self.d, self.arm, self.camera, self.fps = data, arm, camera, fps
         self.r = mujoco.Renderer(model, H, W - PANEL)
+        self.inset = mujoco.Renderer(model, 300, 440)
         self.sorter = None
         self.next_t = 0.0
         self.trace = []
@@ -42,7 +43,21 @@ class Recorder:
 
     def write(self, note=None):
         self.r.update_scene(self.d, camera=self.camera)
-        self.ff.stdin.write(np.hstack([self.r.render(), self.panel(note)]).tobytes())
+        view = self.r.render().copy()
+        self.inset.update_scene(self.d, camera="close")
+        view[20:328, 20:468] = 255
+        view[24:324, 24:464] = self.inset.render()
+        self.ff.stdin.write(np.hstack([view, self.panel(note)]).tobytes())
+
+    def card(self, title, lines, seconds):
+        """文字だけの画面"""
+        im = Image.new("RGB", (W, H), (30, 38, 48))
+        g = ImageDraw.Draw(im)
+        g.text((180, 250), title, font=font(64), fill="white")
+        for i, x in enumerate(lines):
+            g.text((180, 410 + 78 * i), x, font=font(38, 3), fill=(214, 222, 232))
+        for _ in range(round(seconds * self.fps)):
+            self.ff.stdin.write(im.tobytes())
 
     def pause(self, seconds, note):
         """物理を止めたまま、同じ場面を指定の長さだけ見せる"""
@@ -90,3 +105,4 @@ class Recorder:
         self.ff.stdin.close()
         self.ff.wait()
         self.r.close()
+        self.inset.close()

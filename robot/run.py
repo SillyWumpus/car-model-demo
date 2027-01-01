@@ -103,6 +103,10 @@ def main():
     sorter = Sorter(arm, ask, identify.decide, err, log=lambda *x: print(*x, flush=True))
     if rec:
         rec.sorter = sorter
+        rec.card("車種を見分けて仕分けるロボットアーム",
+                 ["写真から車のメーカーをVLMが答え、アームがメーカー別の枠にはめ込みます。",
+                  "箱の重さと摩擦、枠の位置の誤差(最大4mm)は、アームに知らせていません。",
+                  "映像は等速です。VLMの待ち時間だけを省略し、秒数を画面に出します。"], 6)
     t = time.time()
 
     def hook(n, box):
@@ -114,13 +118,19 @@ def main():
 
     stats = sorter.run(before_grasp=hook if a.nudge else None)
     if rec:
-        rec.pause(1.0, None)
-        rec.close()
+        rec.pause(1.5, None)
     result = score(model, data, boxes, rows)
     for r in result:
         print("○" if r["ok"] else "×", r)
     good = sum(r["ok"] for r in result)
     print(f"{good}/{len(result)} 正しい枠。シミュレーション内 {data.time:.0f}秒、実時間 {time.time() - t:.0f}秒")
+    if rec:
+        waits = [x["seconds"] for p in stats for x in p.get("answers", [])]
+        rec.card(f"{len(result)}箱中{good}箱が、正しい枠に入りました",
+                 [f"枠に入れずに残した箱: {sum(not r['seated'] for r in result)}箱",
+                  f"省略したVLMの待ち時間: {len(waits)}回、合計{sum(waits):.0f}秒",
+                  "箱は指との摩擦だけで持ち上げています。シミュレータはMuJoCoです。"], 6)
+        rec.close()
     if a.out:
         Path(a.out).parent.mkdir(parents=True, exist_ok=True)
         summary = {"seed": a.seed, "backend": a.backend, "slot_error_mm": a.slot_error, "nudge": a.nudge,
