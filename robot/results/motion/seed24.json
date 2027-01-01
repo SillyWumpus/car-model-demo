@@ -1,0 +1,428 @@
+{
+ "seed": 24,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 132.5,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_005.jpg",
+   "car": "Toyota Yaris Cross",
+   "mass_g": 171,
+   "friction": 0.43,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_008.jpg",
+   "car": "Toyota Alphard",
+   "mass_g": 669,
+   "friction": 0.54,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_042.jpg",
+   "car": "Suzuki Hustler",
+   "mass_g": 623,
+   "friction": 0.62,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_024.jpg",
+   "car": "Nissan Sakura",
+   "mass_g": 226,
+   "friction": 0.46,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_043.jpg",
+   "car": "Suzuki Wagon R",
+   "mass_g": 410,
+   "friction": 0.64,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_027.jpg",
+   "car": "Honda Fit",
+   "mass_g": 318,
+   "friction": 0.83,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_028.jpg",
+   "car": "Honda N-BOX",
+   "mass_g": 468,
+   "friction": 0.76,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_026.jpg",
+   "car": "Nissan Fairlady Z",
+   "mass_g": 624,
+   "friction": 0.71,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.4528839111328125,
+    -0.0453057861328125,
+    0.060260438919067294,
+    -0.6146643040720406
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Fairlady Z",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.074414474521616,
+    "grip": 12.437999999999986,
+    "need": 8.169999999999991,
+    "slip": 0.0004881557190403414,
+    "seat": 0.04048815571904033
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.5
+   },
+   "end": 13.04499999999821
+  },
+  {
+   "start": 14.029999999997663,
+   "seen": [
+    0.5902492065429688,
+    -0.04394944000244141,
+    0.060260438919067294,
+    -0.6826811054175281
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Sakura",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.1845301313314973,
+    "grip": 6.389999999999997,
+    "need": 3.849999999999998,
+    "slip": 0.00020005688911096448,
+    "seat": 0.040200056889110956
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 2.9,
+    "search_mm": 2.3,
+    "press": 9.5
+   },
+   "end": 26.47900000000938
+  },
+  {
+   "start": 27.629000000010784,
+   "seen": [
+    0.36085699462890625,
+    -0.14313099670410157,
+    0.060260438919067294,
+    0.11082411981228502
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "N-BOX",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.538626880383633,
+    "grip": 7.271999999999995,
+    "need": 4.479999999999997,
+    "slip": 0.00021464192770231138,
+    "seat": 0.040214641927702306
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 4.1,
+    "search_mm": 3.3,
+    "press": 9.6
+   },
+   "end": 41.51299999999395
+  },
+  {
+   "start": 42.54399999999155,
+   "seen": [
+    0.5433382568359375,
+    -0.17669406127929688,
+    0.060260438919067294,
+    -0.8685416531555586
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Fit",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 2,
+   "hold": {
+    "weight": 3.095036220407613,
+    "grip": 5.507999999999998,
+    "need": 3.219999999999999,
+    "slip": 0.00021894739540686406,
+    "seat": 0.04021894739540686
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.0
+   },
+   "end": 57.41499999995689
+  },
+  {
+   "start": 58.596999999954136,
+   "seen": [
+    0.394895751953125,
+    -0.2774339599609375,
+    0.060260438919067294,
+    -1.0187375470494116
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Hustler",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.069010507345934,
+    "grip": 12.122999999999987,
+    "need": 7.944999999999991,
+    "slip": 0.0004751892990421542,
+    "seat": 0.04047518929904215
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 8.4,
+    "search_mm": 5.5,
+    "press": 9.1
+   },
+   "end": 78.32700000000995
+  },
+  {
+   "start": 79.50900000001559,
+   "seen": [
+    0.5800674438476563,
+    -0.303468994140625,
+    0.060260438919067294,
+    -0.12526662549610945
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Yaris Cross",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.657307319601815,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 8.326046731604064e-05,
+    "seat": 0.040083260467316036
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 4.0,
+    "search_mm": 3.2,
+    "press": 9.5
+   },
+   "end": 94.09100000008522
+  },
+  {
+   "start": 95.37100000009133,
+   "seen": [
+    0.485091796875,
+    -0.41631243896484377,
+    0.060260438919067294,
+    -0.6480568820322171
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Wagon R",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.9977972364757965,
+    "grip": 7.208999999999995,
+    "need": 4.434999999999997,
+    "slip": 0.00021324035212985393,
+    "seat": 0.04021324035212985
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 4.1,
+    "search_mm": 3.2,
+    "press": 9.0
+   },
+   "end": 111.83100000016992
+  },
+  {
+   "start": 113.14100000017618,
+   "seen": [
+    0.34764801025390624,
+    -0.4359980773925781,
+    0.060260438919067294,
+    0.9251071947088416
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Alphard",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.528267961871582,
+    "grip": 10.35899999999999,
+    "need": 6.684999999999993,
+    "slip": 0.0003349820540470163,
+    "seat": 0.04033498205404701
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 6.1,
+    "search_mm": 4.4,
+    "press": 9.0
+   },
+   "end": 130.76200000026031
+  }
+ ]
+}

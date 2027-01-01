@@ -1,0 +1,428 @@
+{
+ "seed": 23,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 134.1,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_025.jpg",
+   "car": "Nissan Skyline",
+   "mass_g": 506,
+   "friction": 0.53,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_004.jpg",
+   "car": "Toyota Aqua",
+   "mass_g": 661,
+   "friction": 0.68,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_044.jpg",
+   "car": "Daihatsu Tanto",
+   "mass_g": 553,
+   "friction": 0.41,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_030.jpg",
+   "car": "Honda Vezel",
+   "mass_g": 465,
+   "friction": 0.7,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 466,
+   "friction": 0.37,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_021.jpg",
+   "car": "Nissan Serena",
+   "mass_g": 298,
+   "friction": 0.6,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_042.jpg",
+   "car": "Suzuki Hustler",
+   "mass_g": 362,
+   "friction": 0.8,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_005.jpg",
+   "car": "Toyota Yaris Cross",
+   "mass_g": 616,
+   "friction": 0.59,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.3592427368164062,
+    -0.054438644409179685,
+    0.060260438919067294,
+    0.9392859975104781
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Serena",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.873159365994848,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 5.5165432619035415e-05,
+    "seat": 0.04005516543261903
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 4.0,
+    "search_mm": 3.2,
+    "press": 9.1
+   },
+   "end": 15.567999999996811
+  },
+  {
+   "start": 16.55499999999725,
+   "seen": [
+    0.5927662963867187,
+    -0.05417069244384766,
+    0.060260438919067294,
+    0.8888727575494415
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Daihatsu",
+       "model": "Tanto",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.390666666527981,
+    "grip": 11.996999999999987,
+    "need": 7.8549999999999915,
+    "slip": 0.0005312326457249492,
+    "seat": 0.040531232645724946
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 4.0,
+    "search_mm": 3.2,
+    "press": 9.8
+   },
+   "end": 31.052000000014967
+  },
+  {
+   "start": 32.23400000001558,
+   "seen": [
+    0.4722623291015625,
+    -0.12704874420166015,
+    0.060260438919067294,
+    -0.7457488879302941
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Skyline",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.929403946804112,
+    "grip": 12.374999999999988,
+    "need": 8.124999999999991,
+    "slip": 0.0004750581327143223,
+    "seat": 0.04047505813271431
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 44.04099999998806
+  },
+  {
+   "start": 45.192999999985375,
+   "seen": [
+    0.5900818481445312,
+    -0.19607949829101562,
+    0.060260438919067294,
+    -0.7423374451529299
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Yaris Cross",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 2,
+   "hold": {
+    "weight": 6.022824183625173,
+    "grip": 9.035999999999992,
+    "need": 5.739999999999995,
+    "slip": 0.00030148459410252415,
+    "seat": 0.040301484594102516
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 5.3,
+    "search_mm": 4.0,
+    "press": 9.3
+   },
+   "end": 63.46799999994278
+  },
+  {
+   "start": 64.74899999994511,
+   "seen": [
+    0.3678301391601563,
+    -0.2737633361816406,
+    0.060260438919067294,
+    -0.4873283857641826
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Aqua",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.440749998510054,
+    "grip": 11.492999999999988,
+    "need": 7.494999999999992,
+    "slip": 0.0004046602756632537,
+    "seat": 0.040404660275663244
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 3.9,
+    "search_mm": 3.1,
+    "press": 9.1
+   },
+   "end": 78.73900000001191
+  },
+  {
+   "start": 80.13400000001857,
+   "seen": [
+    0.5061052856445313,
+    -0.2949858703613281,
+    0.060260438919067294,
+    -0.8468593274035967
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.547330962735602,
+    "grip": 11.744999999999989,
+    "need": 7.674999999999992,
+    "slip": 0.00045678748956207616,
+    "seat": 0.04045678748956207
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 3.2,
+    "search_mm": 2.5,
+    "press": 9.1
+   },
+   "end": 94.01100000008483
+  },
+  {
+   "start": 95.04000000008975,
+   "seen": [
+    0.5106318054199219,
+    -0.425104248046875,
+    0.060260438919067294,
+    -0.7576575456397197
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Hustler",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.5289221184242865,
+    "grip": 5.633999999999998,
+    "need": 3.3099999999999987,
+    "slip": 0.00016578007555005393,
+    "seat": 0.04016578007555005
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 4.1,
+    "search_mm": 3.3,
+    "press": 9.1
+   },
+   "end": 111.60100000016882
+  },
+  {
+   "start": 112.91200000017508,
+   "seen": [
+    0.37342544555664064,
+    -0.4520321960449219,
+    0.060260438919067294,
+    -0.10445921474126596
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Vezel",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.531924640289531,
+    "grip": 7.019999999999996,
+    "need": 4.299999999999997,
+    "slip": 0.00019998897996204205,
+    "seat": 0.040199988979962034
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 7.8,
+    "search_mm": 5.3,
+    "press": 9.0
+   },
+   "end": 132.59300000026906
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "seed": 32,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 139.6,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_023.jpg",
+   "car": "Nissan X-Trail",
+   "mass_g": 685,
+   "friction": 0.43,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_040.jpg",
+   "car": "Suzuki Jimny",
+   "mass_g": 261,
+   "friction": 0.86,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_027.jpg",
+   "car": "Honda Fit",
+   "mass_g": 274,
+   "friction": 0.36,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 502,
+   "friction": 0.77,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_006.jpg",
+   "car": "Toyota Corolla Touring",
+   "mass_g": 574,
+   "friction": 0.39,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_042.jpg",
+   "car": "Suzuki Hustler",
+   "mass_g": 664,
+   "friction": 0.38,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_024.jpg",
+   "car": "Nissan Sakura",
+   "mass_g": 378,
+   "friction": 0.55,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_014.jpg",
+   "car": "Toyota GR86",
+   "mass_g": 691,
+   "friction": 0.62,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.3541356506347656,
+    -0.08473976135253906,
+    0.060260438919067294,
+    0.020405273430241566
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Jimny",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.5116838308940417,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 7.870576341832179e-05,
+    "seat": 0.040078705763418314
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 5.5,
+    "search_mm": 4.1,
+    "press": 9.5
+   },
+   "end": 17.598999999998526
+  },
+  {
+   "start": 18.78899999999998,
+   "seen": [
+    0.5860928955078125,
+    -0.07273021697998047,
+    0.060260438919067294,
+    0.020179970002020875
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Fit",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.665652269919816,
+    "grip": 7.649999999999995,
+    "need": 4.7499999999999964,
+    "slip": 0.0002063819621297886,
+    "seat": 0.040206381962129785
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 4.8,
+    "search_mm": 3.7,
+    "press": 9.2
+   },
+   "end": 33.16400000001341
+  },
+  {
+   "start": 34.196000000011004,
+   "seen": [
+    0.466666259765625,
+    -0.16126705932617189,
+    0.060260438919067294,
+    -0.5611426224866638
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "GR86",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.748742825907594,
+    "grip": 12.437999999999986,
+    "need": 8.169999999999991,
+    "slip": 0.0004708140758019492,
+    "seat": 0.04047081407580194
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 4.3,
+    "search_mm": 3.4,
+    "press": 9.6
+   },
+   "end": 47.83099999997923
+  },
+  {
+   "start": 49.11399999997624,
+   "seen": [
+    0.3424146728515625,
+    -0.23199237060546876,
+    0.060260438919067294,
+    -0.571490201744112
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Sakura",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 2,
+   "hold": {
+    "weight": 3.6571734447445485,
+    "grip": 10.92599999999999,
+    "need": 7.089999999999993,
+    "slip": 0.00036541586225510023,
+    "seat": 0.040365415862255095
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 7.7,
+    "search_mm": 5.3,
+    "press": 9.0
+   },
+   "end": 70.587999999973
+  },
+  {
+   "start": 71.57599999997771,
+   "seen": [
+    0.5834052734375,
+    -0.2275427703857422,
+    0.060260438919067294,
+    0.7409670490350022
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Corolla Touring",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.606651917478689,
+    "grip": 13.004999999999987,
+    "need": 8.57499999999999,
+    "slip": 0.0006745021824942319,
+    "seat": 0.04067450218249422
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 3.9,
+    "search_mm": 3.1,
+    "press": 9.6
+   },
+   "end": 85.55200000004444
+  },
+  {
+   "start": 86.94200000005108,
+   "seen": [
+    0.45295565795898435,
+    -0.30244647216796877,
+    0.060260438919067294,
+    0.7254701146518312
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "X-Trail",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.684549919391997,
+    "grip": 14.516999999999983,
+    "need": 9.654999999999989,
+    "slip": 0.0007201330915766707,
+    "seat": 0.04072013309157666
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 5.9,
+    "search_mm": 4.3,
+    "press": 9.0
+   },
+   "end": 104.27400000013384
+  },
+  {
+   "start": 105.43000000013936,
+   "seen": [
+    0.3897589416503906,
+    -0.4199777526855469,
+    0.060260438919067294,
+    1.0358409667811457
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.883881114740234,
+    "grip": 5.948999999999997,
+    "need": 3.5349999999999984,
+    "slip": 0.00013801823542666862,
+    "seat": 0.04013801823542666
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 4.4,
+    "search_mm": 3.5,
+    "press": 9.3
+   },
+   "end": 121.68200000021696
+  },
+  {
+   "start": 122.87200000022264,
+   "seen": [
+    0.5236787109375,
+    -0.416961669921875,
+    0.060260438919067294,
+    -0.17525444211776264
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Hustler",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.491773034827709,
+    "grip": 15.398999999999981,
+    "need": 10.284999999999988,
+    "slip": 0.0008608821835563407,
+    "seat": 0.04086088218355634
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 2.6,
+    "search_mm": 2.0,
+    "press": 9.3
+   },
+   "end": 137.9420000002946
+  }
+ ]
+}

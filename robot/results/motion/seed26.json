@@ -1,0 +1,428 @@
+{
+ "seed": 26,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 138.3,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_024.jpg",
+   "car": "Nissan Sakura",
+   "mass_g": 487,
+   "friction": 0.84,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_003.jpg",
+   "car": "Toyota Aqua",
+   "mass_g": 372,
+   "friction": 0.86,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_009.jpg",
+   "car": "Toyota Sienta",
+   "mass_g": 433,
+   "friction": 0.88,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 543,
+   "friction": 0.42,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_048.jpg",
+   "car": "Mitsubishi Outlander",
+   "mass_g": 239,
+   "friction": 0.4,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_019.jpg",
+   "car": "Nissan Note",
+   "mass_g": 281,
+   "friction": 0.82,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_029.jpg",
+   "car": "Honda Freed",
+   "mass_g": 516,
+   "friction": 0.52,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_042.jpg",
+   "car": "Suzuki Hustler",
+   "mass_g": 363,
+   "friction": 0.78,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.3510466613769531,
+    -0.05045727920532227,
+    0.060260438919067294,
+    0.4255076284318462
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Sienta",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.198706042623634,
+    "grip": 5.822999999999998,
+    "need": 3.4449999999999985,
+    "slip": 0.0001692122549537714,
+    "seat": 0.04016921225495376
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 6.8,
+    "search_mm": 4.8,
+    "press": 9.0
+   },
+   "end": 17.402999999998286
+  },
+  {
+   "start": 18.678999999999846,
+   "seen": [
+    0.4909075927734375,
+    -0.06372837829589843,
+    0.060260438919067294,
+    -0.5451025363991708
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Mitsubishi",
+       "model": "Outlander",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.3161517163582324,
+    "grip": 9.60299999999999,
+    "need": 6.144999999999994,
+    "slip": 0.0003520348965817104,
+    "seat": 0.04035203489658171
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 1.8,
+    "search_mm": 0.7,
+    "press": 9.0
+   },
+   "end": 30.542000000014344
+  },
+  {
+   "start": 31.729000000015795,
+   "seen": [
+    0.4053927307128906,
+    -0.21398562622070313,
+    0.060260438919067294,
+    0.4260976517713533
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Sakura",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.72640138084957,
+    "grip": 6.326999999999996,
+    "need": 3.804999999999998,
+    "slip": 0.00017107626708709898,
+    "seat": 0.040171076267087096
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 3.7,
+    "search_mm": 3.0,
+    "press": 9.1
+   },
+   "end": 46.149999999983145
+  },
+  {
+   "start": 47.13499999998085,
+   "seen": [
+    0.5703643798828125,
+    -0.1767978973388672,
+    0.060260438919067294,
+    -0.38544080259528135
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Aqua",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 2,
+   "hold": {
+    "weight": 3.6295113917982507,
+    "grip": 5.633999999999998,
+    "need": 3.3099999999999987,
+    "slip": 0.00019753289433853353,
+    "seat": 0.04019753289433853
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 6.5,
+    "search_mm": 4.7,
+    "press": 9.4
+   },
+   "end": 66.2339999999522
+  },
+  {
+   "start": 67.62799999995886,
+   "seen": [
+    0.417296875,
+    -0.3419847106933594,
+    0.060260438919067294,
+    0.8831250567058051
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.289986858231662,
+    "grip": 11.744999999999989,
+    "need": 7.674999999999992,
+    "slip": 0.0005133365192870666,
+    "seat": 0.04051333651928706
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 4.8,
+    "search_mm": 3.7,
+    "press": 9.2
+   },
+   "end": 83.6800000000355
+  },
+  {
+   "start": 84.71400000004044,
+   "seen": [
+    0.5672153930664062,
+    -0.3432965087890625,
+    0.060260438919067294,
+    -0.05099353027899722
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Hustler",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.5325284321226857,
+    "grip": 5.129999999999999,
+    "need": 2.9499999999999993,
+    "slip": 0.0001235135805973043,
+    "seat": 0.0401235135805973
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 98.64300000010695
+  },
+  {
+   "start": 99.94800000011318,
+   "seen": [
+    0.35856243896484374,
+    -0.4665964050292969,
+    0.060260438919067294,
+    0.12374564426329493
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.7218155021426758,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 3.6819488135489116e-05,
+    "seat": 0.040036819488135485
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 5.3,
+    "search_mm": 4.1,
+    "press": 9.2
+   },
+   "end": 117.7540000001982
+  },
+  {
+   "start": 118.90900000020372,
+   "seen": [
+    0.4966985168457031,
+    -0.46430722045898437,
+    0.060260438919067294,
+    0.564378895843328
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Freed",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.036127716688785,
+    "grip": 10.10699999999999,
+    "need": 6.504999999999994,
+    "slip": 0.0004236702920291953,
+    "seat": 0.04042367029202919
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 5.8,
+    "search_mm": 4.3,
+    "press": 9.5
+   },
+   "end": 136.78400000028907
+  }
+ ]
+}

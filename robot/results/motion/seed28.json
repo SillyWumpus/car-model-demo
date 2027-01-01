@@ -1,0 +1,428 @@
+{
+ "seed": 28,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 128.7,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 257,
+   "friction": 0.74,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_008.jpg",
+   "car": "Toyota Alphard",
+   "mass_g": 589,
+   "friction": 0.37,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_021.jpg",
+   "car": "Nissan Serena",
+   "mass_g": 243,
+   "friction": 0.42,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_012.jpg",
+   "car": "Toyota Crown Crossover",
+   "mass_g": 151,
+   "friction": 0.7,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_044.jpg",
+   "car": "Daihatsu Tanto",
+   "mass_g": 654,
+   "friction": 0.35,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_043.jpg",
+   "car": "Suzuki Wagon R",
+   "mass_g": 209,
+   "friction": 0.6,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_020.jpg",
+   "car": "Nissan Note",
+   "mass_g": 604,
+   "friction": 0.52,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_028.jpg",
+   "car": "Honda N-BOX",
+   "mass_g": 152,
+   "friction": 0.56,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.34855859375,
+    -0.07388456726074219,
+    0.060260438919067294,
+    0.44776113565860287
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Wagon R",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.9958905916241538,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 7.75878258505748e-05,
+    "seat": 0.040077587825850566
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 4.1,
+    "search_mm": 3.3,
+    "press": 9.0
+   },
+   "end": 16.17999999999679
+  },
+  {
+   "start": 17.36499999999824,
+   "seen": [
+    0.5735278930664063,
+    -0.05851654052734375,
+    0.060260438919067294,
+    0.5155489051503435
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Serena",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.3542260317204415,
+    "grip": 5.003999999999999,
+    "need": 2.8599999999999994,
+    "slip": 0.00012916850201614104,
+    "seat": 0.04012916850201614
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.0
+   },
+   "end": 29.203000000012707
+  },
+  {
+   "start": 30.189000000013912,
+   "seen": [
+    0.4618832702636719,
+    -0.17790243530273436,
+    0.060260438919067294,
+    -0.9562432096983667
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Crown Crossover",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.4432254137710492,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 9.154417288086798e-05,
+    "seat": 0.04009154417288086
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 1.9,
+    "search_mm": 0.8,
+    "press": 9.3
+   },
+   "end": 41.46999999999405
+  },
+  {
+   "start": 42.74999999999107,
+   "seen": [
+    0.5959638671875,
+    -0.1990426025390625,
+    0.060260438919067294,
+    -0.46575152119138785
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 2,
+   "hold": {
+    "weight": 5.901734720975704,
+    "grip": 9.91799999999999,
+    "need": 6.369999999999994,
+    "slip": 0.0003656066865304859,
+    "seat": 0.04036560668653048
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 5.3,
+    "search_mm": 4.0,
+    "press": 9.3
+   },
+   "end": 61.68799999994693
+  },
+  {
+   "start": 62.844999999944235,
+   "seen": [
+    0.35598370361328124,
+    -0.3128770751953125,
+    0.060260438919067294,
+    -0.07111920092310475
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Alphard",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.73050396407595,
+    "grip": 14.012999999999984,
+    "need": 9.29499999999999,
+    "slip": 0.0006530208070457641,
+    "seat": 0.040653020807045755
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.2
+   },
+   "end": 75.16799999999486
+  },
+  {
+   "start": 76.56200000000152,
+   "seen": [
+    0.5342755737304687,
+    -0.34498880004882815,
+    0.060260438919067294,
+    -1.0828315121092122
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.4921790304913767,
+    "grip": 4.877999999999999,
+    "need": 2.7699999999999996,
+    "slip": 0.00015793554995513883,
+    "seat": 0.040157935549955136
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 4.5,
+    "search_mm": 3.6,
+    "press": 9.4
+   },
+   "end": 92.13500000007588
+  },
+  {
+   "start": 93.16800000008081,
+   "seen": [
+    0.34712197875976564,
+    -0.47629605102539063,
+    0.060260438919067294,
+    -0.2553816189804925
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "N-BOX",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.4663240442739918,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 5.491076142583696e-05,
+    "seat": 0.04005491076142583
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 6.0,
+    "search_mm": 4.4,
+    "press": 9.1
+   },
+   "end": 111.24500000016712
+  },
+  {
+   "start": 112.4350000001728,
+   "seen": [
+    0.48612738037109376,
+    -0.4743614196777344,
+    0.060260438919067294,
+    -0.526660878219672
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Daihatsu",
+       "model": "Tanto",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.397756926295225,
+    "grip": 15.209999999999981,
+    "need": 10.149999999999988,
+    "slip": 0.0008217194896624947,
+    "seat": 0.04082171948966249
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 1.8,
+    "search_mm": 0.6,
+    "press": 9.1
+   },
+   "end": 127.03500000024252
+  }
+ ]
+}

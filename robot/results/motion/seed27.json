@@ -1,0 +1,428 @@
+{
+ "seed": 27,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 146.3,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_038.jpg",
+   "car": "Subaru Levorg",
+   "mass_g": 486,
+   "friction": 0.83,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_029.jpg",
+   "car": "Honda Freed",
+   "mass_g": 528,
+   "friction": 0.85,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 382,
+   "friction": 0.54,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_045.jpg",
+   "car": "Daihatsu Move",
+   "mass_g": 666,
+   "friction": 0.74,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_021.jpg",
+   "car": "Nissan Serena",
+   "mass_g": 370,
+   "friction": 0.8,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_009.jpg",
+   "car": "Toyota Sienta",
+   "mass_g": 371,
+   "friction": 0.38,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_001.jpg",
+   "car": "Toyota Prius",
+   "mass_g": 397,
+   "friction": 0.38,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_019.jpg",
+   "car": "Nissan Note",
+   "mass_g": 391,
+   "friction": 0.8,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.5901217041015625,
+    -0.04070205688476562,
+    0.060260438919067294,
+    0.9443955383779041
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.714156370726226,
+    "grip": 6.830999999999996,
+    "need": 4.164999999999997,
+    "slip": 0.00018514302478469375,
+    "seat": 0.04018514302478469
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.2
+   },
+   "end": 13.292999999998072
+  },
+  {
+   "start": 14.321999999997502,
+   "seen": [
+    0.46451995849609373,
+    -0.09593767547607422,
+    0.060260438919067294,
+    0.6135370545616374
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Sienta",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.5966876786751825,
+    "grip": 9.350999999999992,
+    "need": 5.9649999999999945,
+    "slip": 0.00027627545413204613,
+    "seat": 0.04027627545413204
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 5.2,
+    "search_mm": 4.0,
+    "press": 9.3
+   },
+   "end": 28.686000000012076
+  },
+  {
+   "start": 29.964000000013638,
+   "seen": [
+    0.34054302978515627,
+    -0.15073291015625,
+    0.060260438919067294,
+    -0.9501881134859081
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.8068186344861425,
+    "grip": 5.759999999999998,
+    "need": 3.3999999999999986,
+    "slip": 0.0001622318792397543,
+    "seat": 0.04016223187923975
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 4.9,
+    "search_mm": 3.8,
+    "press": 9.5
+   },
+   "end": 44.849999999986174
+  },
+  {
+   "start": 45.835999999983876,
+   "seen": [
+    0.5571068725585937,
+    -0.20249136352539063,
+    0.060260438919067294,
+    0.8551117312524523
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Serena",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 2,
+   "hold": {
+    "weight": 3.591633686887953,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 3.6016576686754464e-05,
+    "seat": 0.04003601657668675
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 7.6,
+    "search_mm": 5.2,
+    "press": 9.3
+   },
+   "end": 67.37599999995766
+  },
+  {
+   "start": 68.53399999996319,
+   "seen": [
+    0.34453729248046877,
+    -0.2936583557128906,
+    0.060260438919067294,
+    -0.9365883484842822
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Subaru",
+       "model": "Levorg",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.718394896034143,
+    "grip": 8.720999999999993,
+    "need": 5.514999999999995,
+    "slip": 0.000389393395383897,
+    "seat": 0.04038939339538389
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 8.4,
+    "search_mm": 5.5,
+    "press": 9.0
+   },
+   "end": 88.38900000005799
+  },
+  {
+   "start": 89.57200000006364,
+   "seen": [
+    0.5947633056640625,
+    -0.3266240539550781,
+    0.060260438919067294,
+    0.8993707388294521
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Prius",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.868106214439975,
+    "grip": 10.79999999999999,
+    "need": 6.999999999999993,
+    "slip": 0.0004966247984395794,
+    "seat": 0.04049662479843957
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 3.2,
+    "search_mm": 2.5,
+    "press": 9.4
+   },
+   "end": 103.56700000013046
+  },
+  {
+   "start": 104.95900000013711,
+   "seen": [
+    0.47313919067382815,
+    -0.3760823974609375,
+    0.060260438919067294,
+    -0.359051472774659
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Daihatsu",
+       "model": "Move",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.502800828556566,
+    "grip": 9.224999999999993,
+    "need": 5.874999999999995,
+    "slip": 0.0003358695012704433,
+    "seat": 0.04033586950127044
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 5.8,
+    "search_mm": 4.3,
+    "press": 9.1
+   },
+   "end": 122.93400000022294
+  },
+  {
+   "start": 124.24200000022918,
+   "seen": [
+    0.3450476684570313,
+    -0.4687307739257813,
+    0.060260438919067294,
+    0.8335578364440597
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Freed",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.1389828312660315,
+    "grip": 6.893999999999996,
+    "need": 4.209999999999997,
+    "slip": 0.0001828178233161887,
+    "seat": 0.04018281782331618
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 8.3,
+    "search_mm": 5.5,
+    "press": 9.1
+   },
+   "end": 144.73600000032704
+  }
+ ]
+}

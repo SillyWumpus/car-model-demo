@@ -1,0 +1,428 @@
+{
+ "seed": 39,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 136.8,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 583,
+   "friction": 0.44,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_014.jpg",
+   "car": "Toyota GR86",
+   "mass_g": 554,
+   "friction": 0.54,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_007.jpg",
+   "car": "Toyota Alphard",
+   "mass_g": 162,
+   "friction": 0.71,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_033.jpg",
+   "car": "Mazda CX-5",
+   "mass_g": 469,
+   "friction": 0.6,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_020.jpg",
+   "car": "Nissan Note",
+   "mass_g": 237,
+   "friction": 0.61,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_043.jpg",
+   "car": "Suzuki Wagon R",
+   "mass_g": 173,
+   "friction": 0.82,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_028.jpg",
+   "car": "Honda N-BOX",
+   "mass_g": 333,
+   "friction": 0.74,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_025.jpg",
+   "car": "Nissan Skyline",
+   "mass_g": 489,
+   "friction": 0.76,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.5383289794921875,
+    -0.04561648178100586,
+    0.060260438919067294,
+    -0.22745438020937647
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Mazda",
+       "model": "CX-5",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.568606789421452,
+    "grip": 9.854999999999992,
+    "need": 6.324999999999994,
+    "slip": 0.0003362887749345081,
+    "seat": 0.0403362887749345
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 4.7,
+    "search_mm": 3.6,
+    "press": 9.5
+   },
+   "end": 16.58799999999729
+  },
+  {
+   "start": 17.778999999998746,
+   "seen": [
+    0.346515380859375,
+    -0.09500189208984375,
+    0.060260438919067294,
+    0.15866128405088764
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Skyline",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.746566095866365,
+    "grip": 6.452999999999997,
+    "need": 3.894999999999998,
+    "slip": 0.00017461633079064316,
+    "seat": 0.040174616330790634
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 5.6,
+    "search_mm": 4.2,
+    "press": 9.2
+   },
+   "end": 33.28700000001312
+  },
+  {
+   "start": 34.27500000001082,
+   "seen": [
+    0.4614709777832031,
+    -0.15214959716796875,
+    0.060260438919067294,
+    -0.14309282714769123
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "GR86",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.39334588059497,
+    "grip": 11.11499999999999,
+    "need": 7.2249999999999925,
+    "slip": 0.00038631114144889244,
+    "seat": 0.04038631114144889
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.0
+   },
+   "end": 45.4839999999847
+  },
+  {
+   "start": 46.75999999998172,
+   "seen": [
+    0.596750244140625,
+    -0.17864730834960937,
+    0.060260438919067294,
+    -0.19257089809194627
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "N-BOX",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 2,
+   "hold": {
+    "weight": 3.239500671582465,
+    "grip": 5.318999999999998,
+    "need": 3.084999999999999,
+    "slip": 0.00016057910149126978,
+    "seat": 0.04016057910149126
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 7.8,
+    "search_mm": 5.3,
+    "press": 9.2
+   },
+   "end": 67.82199999995979
+  },
+  {
+   "start": 68.8519999999647,
+   "seen": [
+    0.44993817138671877,
+    -0.28732388305664064,
+    0.060260438919067294,
+    -0.019228705505401456
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Alphard",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.5545244038698127,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 7.714394292051455e-05,
+    "seat": 0.04007714394292051
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 4.9,
+    "search_mm": 3.8,
+    "press": 9.2
+   },
+   "end": 83.99000000003699
+  },
+  {
+   "start": 85.38700000004366,
+   "seen": [
+    0.5863952026367187,
+    -0.3382712707519531,
+    0.060260438919067294,
+    -0.32175057275673646
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.2996294281521332,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 7.223378624176548e-05,
+    "seat": 0.04007223378624176
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 4.7,
+    "search_mm": 3.7,
+    "press": 9.6
+   },
+   "end": 101.63700000012125
+  },
+  {
+   "start": 102.78900000012675,
+   "seen": [
+    0.3557140808105469,
+    -0.3998654174804688,
+    0.060260438919067294,
+    0.3272219373477636
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.684379351121446,
+    "grip": 11.11499999999999,
+    "need": 7.2249999999999925,
+    "slip": 0.00040767346341683713,
+    "seat": 0.04040767346341683
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 5.0,
+    "search_mm": 3.8,
+    "press": 9.8
+   },
+   "end": 119.43700000020624
+  },
+  {
+   "start": 120.62800000021193,
+   "seen": [
+    0.4755754699707031,
+    -0.45318804931640627,
+    0.060260438919067294,
+    -0.9767200555829043
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Wagon R",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.6699426671216298,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 7.46804351919903e-05,
+    "seat": 0.04007468043519198
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 135.11000000028108
+  }
+ ]
+}

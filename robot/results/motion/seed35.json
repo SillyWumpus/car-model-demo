@@ -1,0 +1,428 @@
+{
+ "seed": 35,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 135.4,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_028.jpg",
+   "car": "Honda N-BOX",
+   "mass_g": 235,
+   "friction": 0.6,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_003.jpg",
+   "car": "Toyota Aqua",
+   "mass_g": 208,
+   "friction": 0.49,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_021.jpg",
+   "car": "Nissan Serena",
+   "mass_g": 407,
+   "friction": 0.78,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_026.jpg",
+   "car": "Nissan Fairlady Z",
+   "mass_g": 198,
+   "friction": 0.77,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_048.jpg",
+   "car": "Mitsubishi Outlander",
+   "mass_g": 607,
+   "friction": 0.64,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_042.jpg",
+   "car": "Suzuki Hustler",
+   "mass_g": 503,
+   "friction": 0.78,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_027.jpg",
+   "car": "Honda Fit",
+   "mass_g": 639,
+   "friction": 0.75,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_005.jpg",
+   "car": "Toyota Yaris Cross",
+   "mass_g": 377,
+   "friction": 0.36,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.3656903686523437,
+    -0.06596784973144532,
+    0.060260438919067294,
+    -0.3151499612844888
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Serena",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.9447531961952955,
+    "grip": 6.641999999999996,
+    "need": 4.029999999999998,
+    "slip": 0.0001881063008897681,
+    "seat": 0.04018810630088976
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 6.0,
+    "search_mm": 4.4,
+    "press": 9.1
+   },
+   "end": 17.379999999998258
+  },
+  {
+   "start": 18.364999999999462,
+   "seen": [
+    0.5627333374023438,
+    -0.046511383056640626,
+    0.060260438919067294,
+    -1.0461012609338667
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Fit",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.238784619607676,
+    "grip": 9.665999999999991,
+    "need": 6.189999999999994,
+    "slip": 0.0003236611465454961,
+    "seat": 0.04032366114654549
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 4.7,
+    "search_mm": 3.7,
+    "press": 9.5
+   },
+   "end": 32.29300000001544
+  },
+  {
+   "start": 33.32800000001303,
+   "seen": [
+    0.514628662109375,
+    -0.1789363250732422,
+    0.060260438919067294,
+    0.5778595509651998
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "N-BOX",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.2674403320807732,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 6.454093710721851e-05,
+    "seat": 0.040064540937107214
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 5.9,
+    "search_mm": 4.3,
+    "press": 9.1
+   },
+   "end": 49.2999999999758
+  },
+  {
+   "start": 50.48999999997303,
+   "seen": [
+    0.3624921875,
+    -0.20266749572753906,
+    0.060260438919067294,
+    0.511197832561372
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Yaris Cross",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 2,
+   "hold": {
+    "weight": 3.647837898907406,
+    "grip": 10.988999999999988,
+    "need": 7.134999999999993,
+    "slip": 0.0005067539673594552,
+    "seat": 0.04050675396735945
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 65.16999999994712
+  },
+  {
+   "start": 66.45199999995324,
+   "seen": [
+    0.40490472412109374,
+    -0.3259950256347656,
+    0.060260438919067294,
+    -0.5624972393751326
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Aqua",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.008106822213082,
+    "grip": 7.901999999999994,
+    "need": 4.929999999999996,
+    "slip": 0.00024050045774811095,
+    "seat": 0.0402405004577481
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 5.9,
+    "search_mm": 4.4,
+    "press": 9.1
+   },
+   "end": 82.82300000003141
+  },
+  {
+   "start": 84.21600000003806,
+   "seen": [
+    0.5596830444335937,
+    -0.2993127746582031,
+    0.060260438919067294,
+    0.3101678526752232
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Fairlady Z",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.9144410486491792,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 3.409811885313891e-05,
+    "seat": 0.04003409811885313
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 3.7,
+    "search_mm": 3.0,
+    "press": 9.1
+   },
+   "end": 99.31600000011017
+  },
+  {
+   "start": 100.46500000011565,
+   "seen": [
+    0.51298974609375,
+    -0.42650872802734374,
+    0.060260438919067294,
+    1.076184894529133
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Mitsubishi",
+       "model": "Outlander",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.927565530264191,
+    "grip": 9.41399999999999,
+    "need": 6.0099999999999945,
+    "slip": 0.00036961912541779893,
+    "seat": 0.04036961912541779
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 4.6,
+    "search_mm": 3.6,
+    "press": 9.5
+   },
+   "end": 117.95200000019915
+  },
+  {
+   "start": 119.14300000020484,
+   "seen": [
+    0.3484689331054687,
+    -0.4675185546875,
+    0.060260438919067294,
+    -0.7440019208342293
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Hustler",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.905090142959472,
+    "grip": 6.641999999999996,
+    "need": 4.029999999999998,
+    "slip": 0.0002054506640034331,
+    "seat": 0.040205450664003425
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 133.78400000027474
+  }
+ ]
+}

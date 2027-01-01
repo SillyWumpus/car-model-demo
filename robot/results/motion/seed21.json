@@ -1,0 +1,428 @@
+{
+ "seed": 21,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 136.2,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_003.jpg",
+   "car": "Toyota Aqua",
+   "mass_g": 339,
+   "friction": 0.64,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_037.jpg",
+   "car": "Subaru Forester",
+   "mass_g": 471,
+   "friction": 0.36,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_029.jpg",
+   "car": "Honda Freed",
+   "mass_g": 204,
+   "friction": 0.51,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_044.jpg",
+   "car": "Daihatsu Tanto",
+   "mass_g": 471,
+   "friction": 0.85,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_019.jpg",
+   "car": "Nissan Note",
+   "mass_g": 663,
+   "friction": 0.81,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_006.jpg",
+   "car": "Toyota Corolla Touring",
+   "mass_g": 588,
+   "friction": 0.48,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_027.jpg",
+   "car": "Honda Fit",
+   "mass_g": 360,
+   "friction": 0.87,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_020.jpg",
+   "car": "Nissan Note",
+   "mass_g": 686,
+   "friction": 0.5,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.36742218017578127,
+    -0.09965917205810547,
+    0.060260438919067294,
+    0.8301828789736296
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Subaru",
+       "model": "Forester",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.568481589489606,
+    "grip": 12.563999999999986,
+    "need": 8.259999999999991,
+    "slip": 0.0006135741358044984,
+    "seat": 0.04061357413580449
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 5.9,
+    "search_mm": 4.3,
+    "press": 9.0
+   },
+   "end": 18.17499999999923
+  },
+  {
+   "start": 19.358000000000676,
+   "seen": [
+    0.5800316162109375,
+    -0.09026373291015626,
+    0.060260438919067294,
+    0.29264465217666524
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.47841426718122,
+    "grip": 8.405999999999993,
+    "need": 5.289999999999996,
+    "slip": 0.00027747582290338677,
+    "seat": 0.04027747582290338
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 4.9,
+    "search_mm": 3.8,
+    "press": 9.4
+   },
+   "end": 34.41600000001049
+  },
+  {
+   "start": 35.402000000008194,
+   "seen": [
+    0.3553017272949219,
+    -0.23564289855957032,
+    0.060260438919067294,
+    1.0427217095105563
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Corolla Touring",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.713468681354815,
+    "grip": 11.303999999999988,
+    "need": 7.359999999999992,
+    "slip": 0.0004661376319380103,
+    "seat": 0.040466137631938
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.0
+   },
+   "end": 47.333999999980385
+  },
+  {
+   "start": 48.6159999999774,
+   "seen": [
+    0.49099465942382814,
+    -0.22242170715332032,
+    0.060260438919067294,
+    -1.0189249670111258
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Aqua",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 2,
+   "hold": {
+    "weight": 3.3013056453215324,
+    "grip": 7.1459999999999955,
+    "need": 4.389999999999997,
+    "slip": 0.0002577783394248244,
+    "seat": 0.040257778339424816
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 5.4,
+    "search_mm": 4.1,
+    "press": 9.3
+   },
+   "end": 66.77999999995481
+  },
+  {
+   "start": 68.17199999996146,
+   "seen": [
+    0.39950665283203124,
+    -0.36121282958984374,
+    0.060260438919067294,
+    -1.0329159503768843
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Freed",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.9705218983398214,
+    "grip": 7.397999999999995,
+    "need": 4.569999999999997,
+    "slip": 0.00024562708929740335,
+    "seat": 0.040245627089297395
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 3.7,
+    "search_mm": 3.0,
+    "press": 9.2
+   },
+   "end": 82.93700000003196
+  },
+  {
+   "start": 83.96600000003687,
+   "seen": [
+    0.5565509033203125,
+    -0.3512549743652344,
+    0.060260438919067294,
+    -0.643499014984601
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Fit",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.507790867896586,
+    "grip": 5.003999999999999,
+    "need": 2.8599999999999994,
+    "slip": 0.00012062827866415394,
+    "seat": 0.040120628278664146
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.0
+   },
+   "end": 96.86900000009848
+  },
+  {
+   "start": 98.05600000010415,
+   "seen": [
+    0.48485330200195315,
+    -0.4613275146484375,
+    0.060260438919067294,
+    -0.5433052022689902
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Daihatsu",
+       "model": "Tanto",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.596684772981326,
+    "grip": 5.129999999999999,
+    "need": 2.9499999999999993,
+    "slip": 0.00013484812748155306,
+    "seat": 0.04013484812748155
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 6.0,
+    "search_mm": 4.4,
+    "press": 9.0
+   },
+   "end": 116.75500000019343
+  },
+  {
+   "start": 118.06500000019969,
+   "seen": [
+    0.34751617431640625,
+    -0.479395751953125,
+    0.060260438919067294,
+    -0.0501219525556198
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.701848764363942,
+    "grip": 12.437999999999986,
+    "need": 8.169999999999991,
+    "slip": 0.000575653542342321,
+    "seat": 0.04057565354234231
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 4.1,
+    "search_mm": 3.3,
+    "press": 9.0
+   },
+   "end": 134.73500000027929
+  }
+ ]
+}

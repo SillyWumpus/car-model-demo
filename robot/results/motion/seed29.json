@@ -1,0 +1,428 @@
+{
+ "seed": 29,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 147.8,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_025.jpg",
+   "car": "Nissan Skyline",
+   "mass_g": 534,
+   "friction": 0.78,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 302,
+   "friction": 0.39,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_008.jpg",
+   "car": "Toyota Alphard",
+   "mass_g": 562,
+   "friction": 0.79,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_030.jpg",
+   "car": "Honda Vezel",
+   "mass_g": 414,
+   "friction": 0.75,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_020.jpg",
+   "car": "Nissan Note",
+   "mass_g": 496,
+   "friction": 0.83,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_040.jpg",
+   "car": "Suzuki Jimny",
+   "mass_g": 647,
+   "friction": 0.69,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_012.jpg",
+   "car": "Toyota Crown Crossover",
+   "mass_g": 630,
+   "friction": 0.6,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_038.jpg",
+   "car": "Subaru Levorg",
+   "mass_g": 235,
+   "friction": 0.83,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.35186492919921875,
+    -0.07007806396484376,
+    0.060260438919067294,
+    0.15210511407933058
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Jimny",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.295200775966817,
+    "grip": 9.161999999999992,
+    "need": 5.829999999999995,
+    "slip": 0.00030468439264648564,
+    "seat": 0.04030468439264648
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 4.8,
+    "search_mm": 3.7,
+    "press": 9.1
+   },
+   "end": 16.818999999997573
+  },
+  {
+   "start": 18.009999999999028,
+   "seen": [
+    0.5551681518554688,
+    -0.06531063842773438,
+    0.060260438919067294,
+    0.16979569425239993
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Vezel",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.0322228162430545,
+    "grip": 6.641999999999996,
+    "need": 4.029999999999998,
+    "slip": 0.0002219813480687627,
+    "seat": 0.04022198134806876
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 4.0,
+    "search_mm": 3.2,
+    "press": 9.6
+   },
+   "end": 31.4870000000155
+  },
+  {
+   "start": 32.518000000014915,
+   "seen": [
+    0.4713837890625,
+    -0.1821671905517578,
+    0.060260438919067294,
+    -0.054923290783517986
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Skyline",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.204967647167888,
+    "grip": 7.712999999999995,
+    "need": 4.794999999999996,
+    "slip": 0.00026838481334810077,
+    "seat": 0.040268384813348095
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 7.8,
+    "search_mm": 5.3,
+    "press": 9.8
+   },
+   "end": 50.79099999997233
+  },
+  {
+   "start": 51.778999999970026,
+   "seen": [
+    0.3454553527832031,
+    -0.21099050903320313,
+    0.060260438919067294,
+    -0.6567736745961555
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Crown Crossover",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 2,
+   "hold": {
+    "weight": 6.127104464927302,
+    "grip": 12.437999999999986,
+    "need": 8.169999999999991,
+    "slip": 0.00043903908838504164,
+    "seat": 0.04043903908838504
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.0
+   },
+   "end": 66.27299999995239
+  },
+  {
+   "start": 67.55599999995852,
+   "seen": [
+    0.4164775085449219,
+    -0.32917715454101565,
+    0.060260438919067294,
+    -0.11721739587129165
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.829972407538811,
+    "grip": 6.452999999999997,
+    "need": 3.894999999999998,
+    "slip": 0.0002192350387020092,
+    "seat": 0.040219235038702006
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 4.7,
+    "search_mm": 3.6,
+    "press": 9.6
+   },
+   "end": 83.68800000003554
+  },
+  {
+   "start": 84.84500000004107,
+   "seen": [
+    0.5613840942382813,
+    -0.31646258544921874,
+    0.060260438919067294,
+    -0.8168993643514506
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.9376988001804407,
+    "grip": 7.082999999999996,
+    "need": 4.344999999999997,
+    "slip": 0.000188849136898276,
+    "seat": 0.04018884913689827
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 5.9,
+    "search_mm": 4.3,
+    "press": 9.0
+   },
+   "end": 101.5630000001209
+  },
+  {
+   "start": 102.75400000012658,
+   "seen": [
+    0.3515711059570312,
+    -0.4397365417480469,
+    0.060260438919067294,
+    -0.10038907235778427
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Alphard",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.479804511059474,
+    "grip": 7.586999999999994,
+    "need": 4.7049999999999965,
+    "slip": 0.00021229727409484176,
+    "seat": 0.04021229727409484
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 6.1,
+    "search_mm": 4.4,
+    "press": 9.0
+   },
+   "end": 120.20100000020989
+  },
+  {
+   "start": 121.59900000021656,
+   "seen": [
+    0.4961710205078125,
+    -0.4550966796875,
+    0.060260438919067294,
+    0.5412954144628479
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Subaru",
+       "model": "Levorg",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.273724121962262,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 3.091834321234671e-05,
+    "seat": 0.04003091834321234
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 11.6,
+    "search_mm": 6.7,
+    "press": 9.0
+   },
+   "end": 146.1340000003337
+  }
+ ]
+}

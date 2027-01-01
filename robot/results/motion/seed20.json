@@ -1,0 +1,428 @@
+{
+ "seed": 20,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 127.4,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_012.jpg",
+   "car": "Toyota Crown Crossover",
+   "mass_g": 461,
+   "friction": 0.57,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_033.jpg",
+   "car": "Mazda CX-5",
+   "mass_g": 327,
+   "friction": 0.48,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_026.jpg",
+   "car": "Nissan Fairlady Z",
+   "mass_g": 559,
+   "friction": 0.41,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_009.jpg",
+   "car": "Toyota Sienta",
+   "mass_g": 233,
+   "friction": 0.38,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 523,
+   "friction": 0.89,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_040.jpg",
+   "car": "Suzuki Jimny",
+   "mass_g": 253,
+   "friction": 0.55,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_024.jpg",
+   "car": "Nissan Sakura",
+   "mass_g": 299,
+   "friction": 0.73,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_028.jpg",
+   "car": "Honda N-BOX",
+   "mass_g": 394,
+   "friction": 0.86,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.38751959228515626,
+    -0.046396720886230466,
+    0.060260438919067294,
+    -0.04559302241772323
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "N-BOX",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.8084950901528503,
+    "grip": 6.011999999999997,
+    "need": 3.5799999999999983,
+    "slip": 0.0001841182058503085,
+    "seat": 0.0401841182058503
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 12.707999999998396
+  },
+  {
+   "start": 13.737999999997825,
+   "seen": [
+    0.5902952880859375,
+    -0.04413787841796875,
+    0.060260438919067294,
+    1.0918825313899556
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Sakura",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.8982456125116207,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 3.040872012936584e-05,
+    "seat": 0.04003040872012936
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 8.2,
+    "search_mm": 5.4,
+    "press": 9.2
+   },
+   "end": 31.91400000001602
+  },
+  {
+   "start": 32.90100000001402,
+   "seen": [
+    0.47643667602539064,
+    -0.14211550903320314,
+    0.060260438919067294,
+    0.8247480329790502
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Crown Crossover",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.477701575748953,
+    "grip": 7.7759999999999945,
+    "need": 4.839999999999996,
+    "slip": 0.00022206354574588283,
+    "seat": 0.040222063545745874
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 5.5,
+    "search_mm": 4.1,
+    "press": 9.7
+   },
+   "end": 47.887999999979094
+  },
+  {
+   "start": 49.1719999999761,
+   "seen": [
+    0.34165310668945315,
+    -0.18267886352539062,
+    0.060260438919067294,
+    1.0390727460534706
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 2,
+   "hold": {
+    "weight": 5.090197645204956,
+    "grip": 6.452999999999997,
+    "need": 3.894999999999998,
+    "slip": 0.0001682656333319942,
+    "seat": 0.040168265633331986
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 64.43499999994361
+  },
+  {
+   "start": 65.62399999994929,
+   "seen": [
+    0.596333740234375,
+    -0.21161666870117188,
+    0.060260438919067294,
+    -0.911474739404835
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Sienta",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.2587726329573776,
+    "grip": 7.082999999999996,
+    "need": 4.344999999999997,
+    "slip": 0.00022576363361671896,
+    "seat": 0.04022576363361671
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 77.25600000000483
+  },
+  {
+   "start": 78.64400000001146,
+   "seen": [
+    0.3658017578125,
+    -0.35864715576171874,
+    0.060260438919067294,
+    -0.8960557024835487
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Mazda",
+       "model": "CX-5",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.1808756378593968,
+    "grip": 9.60299999999999,
+    "need": 6.144999999999994,
+    "slip": 0.00032725949695572873,
+    "seat": 0.040327259496955724
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 2.6,
+    "search_mm": 2.0,
+    "press": 9.4
+   },
+   "end": 93.22200000008107
+  },
+  {
+   "start": 94.40400000008671,
+   "seen": [
+    0.5227764892578125,
+    -0.3638299865722656,
+    0.060260438919067294,
+    0.33302975905300825
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Fairlady Z",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.459611592014266,
+    "grip": 12.374999999999988,
+    "need": 8.124999999999991,
+    "slip": 0.0005968937693677983,
+    "seat": 0.040596893769367794
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 3.5,
+    "search_mm": 2.8,
+    "press": 9.0
+   },
+   "end": 109.64500000015948
+  },
+  {
+   "start": 110.79600000016498,
+   "seen": [
+    0.4433320617675781,
+    -0.47697695922851563,
+    0.060260438919067294,
+    0.6978119217298406
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Suzuki",
+       "model": "Jimny",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.453626297350303,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 2.85912705433768e-05,
+    "seat": 0.04002859127054337
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.0
+   },
+   "end": 125.75500000023641
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "seed": 34,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 139.5,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_026.jpg",
+   "car": "Nissan Fairlady Z",
+   "mass_g": 421,
+   "friction": 0.37,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_027.jpg",
+   "car": "Honda Fit",
+   "mass_g": 524,
+   "friction": 0.63,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_025.jpg",
+   "car": "Nissan Skyline",
+   "mass_g": 570,
+   "friction": 0.44,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_016.jpg",
+   "car": "Toyota Roomy",
+   "mass_g": 167,
+   "friction": 0.58,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_033.jpg",
+   "car": "Mazda CX-5",
+   "mass_g": 453,
+   "friction": 0.62,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 545,
+   "friction": 0.71,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_044.jpg",
+   "car": "Daihatsu Tanto",
+   "mass_g": 262,
+   "friction": 0.79,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_008.jpg",
+   "car": "Toyota Alphard",
+   "mass_g": 689,
+   "friction": 0.39,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.5460398559570312,
+    -0.041186477661132814,
+    0.060260438919067294,
+    1.0324217009680794
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Skyline",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.552197655568331,
+    "grip": 11.240999999999989,
+    "need": 7.314999999999992,
+    "slip": 0.0004955012205981858,
+    "seat": 0.04049550122059818
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 3.3,
+    "search_mm": 2.7,
+    "press": 9.0
+   },
+   "end": 14.999999999997126
+  },
+  {
+   "start": 15.986999999996579,
+   "seen": [
+    0.38199078369140627,
+    -0.095697509765625,
+    0.060260438919067294,
+    1.0517077143711875
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Fit",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.086870028750477,
+    "grip": 8.153999999999993,
+    "need": 5.109999999999996,
+    "slip": 0.00023901111171772634,
+    "seat": 0.040239011111717723
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 3.2,
+    "search_mm": 2.6,
+    "press": 9.0
+   },
+   "end": 28.782000000012193
+  },
+  {
+   "start": 29.81100000001345,
+   "seen": [
+    0.5222836303710937,
+    -0.18011236572265624,
+    0.060260438919067294,
+    0.7343174021091836
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.312992707728094,
+    "grip": 8.090999999999994,
+    "need": 5.064999999999996,
+    "slip": 0.00026022331948846093,
+    "seat": 0.040260223319488454
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 1.9,
+    "search_mm": 0.8,
+    "press": 9.0
+   },
+   "end": 41.85799999999315
+  },
+  {
+   "start": 43.046999999990376,
+   "seen": [
+    0.35118792724609377,
+    -0.22055776977539063,
+    0.060260438919067294,
+    -0.5010135050787456
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Daihatsu",
+       "model": "Tanto",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 2,
+   "hold": {
+    "weight": 2.5158107714343902,
+    "grip": 5.4449999999999985,
+    "need": 3.174999999999999,
+    "slip": 0.00019675597853879398,
+    "seat": 0.040196755978538785
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 4.9,
+    "search_mm": 3.8,
+    "press": 9.0
+   },
+   "end": 62.06599999994605
+  },
+  {
+   "start": 63.25499999994328,
+   "seen": [
+    0.45993450927734375,
+    -0.29457464599609373,
+    0.060260438919067294,
+    1.058940427128166
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Fairlady Z",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.08631319793742,
+    "grip": 11.11499999999999,
+    "need": 7.2249999999999925,
+    "slip": 0.0004723508523169492,
+    "seat": 0.04047235085231694
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 76.55400000000148
+  },
+  {
+   "start": 77.70800000000699,
+   "seen": [
+    0.5898143310546875,
+    -0.2910408935546875,
+    0.060260438919067294,
+    -0.5866861323450769
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Mazda",
+       "model": "CX-5",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.416471387171404,
+    "grip": 7.1459999999999955,
+    "need": 4.389999999999997,
+    "slip": 0.00020997758422450493,
+    "seat": 0.040209977584224496
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 5.3,
+    "search_mm": 4.0,
+    "press": 9.1
+   },
+   "end": 94.61400000008771
+  },
+  {
+   "start": 95.92900000009399,
+   "seen": [
+    0.34856930541992187,
+    -0.42341348266601564,
+    0.060260438919067294,
+    0.2624637133330696
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Roomy",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.5974346803323294,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 2.9526789281406764e-05,
+    "seat": 0.0400295267892814
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 15.4,
+    "search_mm": 7.9,
+    "press": 9.5
+   },
+   "end": 122.61600000022142
+  },
+  {
+   "start": 123.90200000022756,
+   "seen": [
+    0.49430859375,
+    -0.4268524169921875,
+    0.060260438919067294,
+    0.5885302382419022
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Alphard",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.734022266694785,
+    "grip": 15.146999999999982,
+    "need": 10.104999999999988,
+    "slip": 0.0008505600300874504,
+    "seat": 0.04085056003008745
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 2.5,
+    "search_mm": 1.8,
+    "press": 9.1
+   },
+   "end": 137.71700000029352
+  }
+ ]
+}

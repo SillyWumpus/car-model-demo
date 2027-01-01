@@ -1,0 +1,428 @@
+{
+ "seed": 30,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 133.0,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_024.jpg",
+   "car": "Nissan Sakura",
+   "mass_g": 480,
+   "friction": 0.62,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_019.jpg",
+   "car": "Nissan Note",
+   "mass_g": 165,
+   "friction": 0.56,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_037.jpg",
+   "car": "Subaru Forester",
+   "mass_g": 170,
+   "friction": 0.57,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_031.jpg",
+   "car": "Honda Step WGN",
+   "mass_g": 688,
+   "friction": 0.89,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_027.jpg",
+   "car": "Honda Fit",
+   "mass_g": 338,
+   "friction": 0.47,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_045.jpg",
+   "car": "Daihatsu Move",
+   "mass_g": 678,
+   "friction": 0.83,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_005.jpg",
+   "car": "Toyota Yaris Cross",
+   "mass_g": 629,
+   "friction": 0.64,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_004.jpg",
+   "car": "Toyota Aqua",
+   "mass_g": 549,
+   "friction": 0.86,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.35408233642578124,
+    -0.05412480926513672,
+    0.060260438919067294,
+    0.1800101154553444
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Sakura",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.658754327397104,
+    "grip": 8.216999999999993,
+    "need": 5.154999999999996,
+    "slip": 0.0002485564590721505,
+    "seat": 0.040248556459072146
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 5.7,
+    "search_mm": 4.3,
+    "press": 9.8
+   },
+   "end": 17.155999999997984
+  },
+  {
+   "start": 18.139999999999187,
+   "seen": [
+    0.5349715576171875,
+    -0.06780995178222657,
+    0.060260438919067294,
+    0.013763749145747628
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Step WGN",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.721029890371685,
+    "grip": 9.098999999999993,
+    "need": 5.784999999999995,
+    "slip": 0.00031147846367164726,
+    "seat": 0.04031147846367164
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 2.0,
+    "search_mm": 1.1,
+    "press": 9.1
+   },
+   "end": 29.534000000013112
+  },
+  {
+   "start": 30.567000000014374,
+   "seen": [
+    0.46139639282226563,
+    -0.174873291015625,
+    0.060260438919067294,
+    0.34218557372264624
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Aqua",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.3480278582360565,
+    "grip": 6.5159999999999965,
+    "need": 3.9399999999999977,
+    "slip": 0.0001936036300441102,
+    "seat": 0.0401936036300441
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 5.1,
+    "search_mm": 3.9,
+    "press": 9.2
+   },
+   "end": 45.24599999998525
+  },
+  {
+   "start": 46.526999999982266,
+   "seen": [
+    0.5980514526367188,
+    -0.181809326171875,
+    0.060260438919067294,
+    0.7920129229129871
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Yaris Cross",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 2,
+   "hold": {
+    "weight": 6.133327365258028,
+    "grip": 9.476999999999991,
+    "need": 6.054999999999994,
+    "slip": 0.00033801896191121517,
+    "seat": 0.04033801896191121
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 61.231999999947995
+  },
+  {
+   "start": 62.62499999994475,
+   "seen": [
+    0.342233154296875,
+    -0.23887957763671874,
+    0.060260438919067294,
+    0.5208006588199798
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Fit",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 3.2659930242801978,
+    "grip": 7.1459999999999955,
+    "need": 4.389999999999997,
+    "slip": 0.00019674423718708616,
+    "seat": 0.04019674423718708
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 4.9,
+    "search_mm": 3.8,
+    "press": 9.1
+   },
+   "end": 78.07400000000874
+  },
+  {
+   "start": 79.2590000000144,
+   "seen": [
+    0.5276952514648438,
+    -0.3073446350097656,
+    0.060260438919067294,
+    -0.6910984920959143
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.5920828266312776,
+    "grip": 6.0749999999999975,
+    "need": 3.6249999999999982,
+    "slip": 0.0001457235781223206,
+    "seat": 0.040145723578122315
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.0
+   },
+   "end": 92.36500000007698
+  },
+  {
+   "start": 93.51700000008248,
+   "seen": [
+    0.358143310546875,
+    -0.39694561767578124,
+    0.060260438919067294,
+    -0.9544513683379342
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Subaru",
+       "model": "Forester",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 1.6417075517661666,
+    "grip": 6.200999999999997,
+    "need": 3.714999999999998,
+    "slip": 0.00019448168109502127,
+    "seat": 0.04019448168109502
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 3.6,
+    "search_mm": 2.9,
+    "press": 9.0
+   },
+   "end": 109.27400000015771
+  },
+  {
+   "start": 110.46000000016338,
+   "seen": [
+    0.5218087158203125,
+    -0.4352628173828125,
+    0.060260438919067294,
+    0.9354800074176186
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Daihatsu",
+       "model": "Move",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.625137250832272,
+    "grip": 8.090999999999994,
+    "need": 5.064999999999996,
+    "slip": 0.00025704984775200534,
+    "seat": 0.040257049847752
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 8.0,
+    "search_mm": 5.4,
+    "press": 9.1
+   },
+   "end": 131.326000000263
+  }
+ ]
+}

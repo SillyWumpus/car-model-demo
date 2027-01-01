@@ -1,0 +1,428 @@
+{
+ "seed": 36,
+ "backend": "truth",
+ "slot_error_mm": 4.0,
+ "nudge": 4,
+ "sim_seconds": 132.4,
+ "correct": 8,
+ "boxes": [
+  {
+   "file": "car_030.jpg",
+   "car": "Honda Vezel",
+   "mass_g": 246,
+   "friction": 0.54,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_019.jpg",
+   "car": "Nissan Note",
+   "mass_g": 472,
+   "friction": 0.49,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_038.jpg",
+   "car": "Subaru Levorg",
+   "mass_g": 220,
+   "friction": 0.71,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_016.jpg",
+   "car": "Toyota Roomy",
+   "mass_g": 573,
+   "friction": 0.35,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_020.jpg",
+   "car": "Nissan Note",
+   "mass_g": 418,
+   "friction": 0.51,
+   "want": "日産",
+   "got": "日産",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_044.jpg",
+   "car": "Daihatsu Tanto",
+   "mass_g": 678,
+   "friction": 0.61,
+   "want": "その他",
+   "got": "その他",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_005.jpg",
+   "car": "Toyota Yaris Cross",
+   "mass_g": 561,
+   "friction": 0.44,
+   "want": "トヨタ",
+   "got": "トヨタ",
+   "seated": true,
+   "ok": true
+  },
+  {
+   "file": "car_028.jpg",
+   "car": "Honda N-BOX",
+   "mass_g": 648,
+   "friction": 0.7,
+   "want": "ホンダ",
+   "got": "ホンダ",
+   "seated": true,
+   "ok": true
+  }
+ ],
+ "picks": [
+  {
+   "start": 1.8489999999999072,
+   "seen": [
+    0.3659384460449219,
+    -0.0681676483154297,
+    0.060260438919067294,
+    -0.33862472760812845
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Roomy",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 1,
+   "hold": {
+    "weight": 5.57831315588347,
+    "grip": 14.390999999999984,
+    "need": 9.564999999999989,
+    "slip": 0.0007690518078039164,
+    "seat": 0.04076905180780391
+   },
+   "place": {
+    "slot": [
+     0,
+     0
+    ],
+    "search_s": 4.9,
+    "search_mm": 3.8,
+    "press": 9.1
+   },
+   "end": 15.393999999996907
+  },
+  {
+   "start": 16.6769999999974,
+   "seen": [
+    0.5396312866210937,
+    -0.06865547943115234,
+    0.060260438919067294,
+    -0.6322126714428997
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.600974111963555,
+    "grip": 10.54799999999999,
+    "need": 6.819999999999993,
+    "slip": 0.0003790534207580143,
+    "seat": 0.04037905342075801
+   },
+   "place": {
+    "slot": [
+     2,
+     0
+    ],
+    "search_s": 3.1,
+    "search_mm": 2.5,
+    "press": 9.2
+   },
+   "end": 29.485000000013052
+  },
+  {
+   "start": 30.47300000001426,
+   "seen": [
+    0.34911685180664065,
+    -0.1994417724609375,
+    0.060260438919067294,
+    0.3239517086872006
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "Vezel",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.3587211044956455,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 3.765587345034952e-05,
+    "seat": 0.040037655873450345
+   },
+   "place": {
+    "slot": [
+     1,
+     0
+    ],
+    "search_s": 5.5,
+    "search_mm": 4.1,
+    "press": 9.1
+   },
+   "end": 46.13099999998319
+  },
+  {
+   "start": 47.15999999998079,
+   "seen": [
+    0.57164794921875,
+    -0.19995663452148438,
+    0.060260438919067294,
+    0.6726711484072743
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Toyota",
+       "model": "Yaris Cross",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "トヨタ",
+   "attempts": 2,
+   "hold": {
+    "weight": 5.471783600695362,
+    "grip": 11.870999999999988,
+    "need": 7.764999999999992,
+    "slip": 0.0004984226903707195,
+    "seat": 0.04049842269037071
+   },
+   "place": {
+    "slot": [
+     0,
+     1
+    ],
+    "search_s": 3.6,
+    "search_mm": 2.9,
+    "press": 9.1
+   },
+   "end": 63.68299999994228
+  },
+  {
+   "start": 65.07299999994666,
+   "seen": [
+    0.4702965393066406,
+    -0.28195938110351565,
+    0.060260438919067294,
+    0.41643863281374505
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Subaru",
+       "model": "Levorg",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 2.1181917383782896,
+    "grip": 4.5,
+    "need": 2.5,
+    "slip": 4.119630587922388e-05,
+    "seat": 0.04004119630587922
+   },
+   "place": {
+    "slot": [
+     3,
+     0
+    ],
+    "search_s": 1.9,
+    "search_mm": 0.7,
+    "press": 9.3
+   },
+   "end": 78.62700000001138
+  },
+  {
+   "start": 79.81400000001705,
+   "seen": [
+    0.58692333984375,
+    -0.3358644714355469,
+    0.060260438919067294,
+    -0.17593774267444973
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Honda",
+       "model": "N-BOX",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "ホンダ",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.332429276229125,
+    "grip": 8.783999999999992,
+    "need": 5.559999999999995,
+    "slip": 0.0002843560819710213,
+    "seat": 0.040284356081971014
+   },
+   "place": {
+    "slot": [
+     1,
+     1
+    ],
+    "search_s": 7.7,
+    "search_mm": 5.2,
+    "press": 9.1
+   },
+   "end": 98.60300000010676
+  },
+  {
+   "start": 99.79200000011244,
+   "seen": [
+    0.3534820861816406,
+    -0.4041409912109375,
+    0.060260438919067294,
+    -0.9391052354514888
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Nissan",
+       "model": "Note",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "日産",
+   "attempts": 1,
+   "hold": {
+    "weight": 4.073054771475406,
+    "grip": 9.791999999999991,
+    "need": 6.279999999999994,
+    "slip": 0.0003305424754922865,
+    "seat": 0.04033054247549228
+   },
+   "place": {
+    "slot": [
+     2,
+     1
+    ],
+    "search_s": 3.6,
+    "search_mm": 2.9,
+    "press": 9.1
+   },
+   "end": 115.21100000018606
+  },
+  {
+   "start": 116.36200000019156,
+   "seen": [
+    0.48622735595703126,
+    -0.4295810546875,
+    0.060260438919067294,
+    -0.8505898168795525
+   ],
+   "conf": 1.0,
+   "answers": [
+    {
+     "candidates": [
+      {
+       "maker": "Daihatsu",
+       "model": "Tanto",
+       "reason": ""
+      }
+     ],
+     "seconds": 0.0
+    }
+   ],
+   "looks": 1,
+   "zone": "その他",
+   "attempts": 1,
+   "hold": {
+    "weight": 6.622923976468402,
+    "grip": 9.224999999999993,
+    "need": 5.874999999999995,
+    "slip": 0.0003092948454682752,
+    "seat": 0.04030929484546827
+   },
+   "place": {
+    "slot": [
+     3,
+     1
+    ],
+    "search_s": 0.0,
+    "search_mm": 0.0,
+    "press": 9.1
+   },
+   "end": 130.69700000026
+  }
+ ]
+}
