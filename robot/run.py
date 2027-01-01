@@ -95,7 +95,7 @@ def main():
         ans = identify.ask(img, a.backend, a.model)
         ans["local"] = a.backend == "local"
         if rec:
-            rec.pause(0.7, f"識別中…({ans['seconds']:.0f}秒を省略)")
+            rec.pause(2.0, f"識別に{ans['seconds']:.0f}秒(待ち時間を省略)")
         return ans
 
     e = a.slot_error / 1000
@@ -104,8 +104,15 @@ def main():
     if rec:
         rec.sorter = sorter
     t = time.time()
-    hook = (lambda n, box: n + 1 == a.nudge and nudge(model, data, arm, box)) if a.nudge else None
-    stats = sorter.run(before_grasp=hook)
+
+    def hook(n, box):
+        if n + 1 == a.nudge:
+            sorter.state = "外乱: 箱を横に押してずらす"
+            if rec:
+                rec.pause(1.5, None)
+            nudge(model, data, arm, box)
+
+    stats = sorter.run(before_grasp=hook if a.nudge else None)
     if rec:
         rec.pause(1.0, None)
         rec.close()
